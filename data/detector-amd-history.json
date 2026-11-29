@@ -7329,7 +7329,14 @@
     "support": 0.9312,
     "resistance": 0.9874,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1795946399999,
+        "change_pct": -1.21323,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "ADAUSDT:2h:1795946399999:BREAK_DOWN",
@@ -7381,7 +7388,14 @@
     "support": 6.414,
     "resistance": 6.822,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1795946399999,
+        "change_pct": -1.63424,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "AAVEUSDT:2h:1795946399999:BREAK_DOWN",
@@ -7433,7 +7447,14 @@
     "support": 0.2767,
     "resistance": 0.2987,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1795946399999,
+        "change_pct": -0.55188,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "SUIUSDT:2h:1795946399999:BREAK_DOWN",
@@ -7537,6 +7558,13 @@
     "support": 1.2693,
     "resistance": 1.3974,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1795946399999,
+        "change_pct": -1.54367,
+        "direction_favorable": false
+      }
+    }
   }
 ]
