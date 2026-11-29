@@ -879,6 +879,22 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 100
+    },
+    {
+      "id": "BTCUSDT:15m:1795949999999:SHORT",
+      "time": 1795949999999,
+      "symbol": "BTCUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 100
+    },
+    {
+      "id": "BNBUSDT:15m:1795949999999:SHORT",
+      "time": 1795949999999,
+      "symbol": "BNBUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
@@ -2551,7 +2567,7 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1795919399999,
+      "checked_to": 1795949999999,
       "hit1r": true,
       "result_r": null,
       "exit_time": null
@@ -2838,11 +2854,11 @@
       "r2": 145.25721428571433,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1795919399999,
+      "status": "STOP",
+      "checked_to": 1795931999999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1795931999999
     },
     {
       "id": "ZECUSDT:15m:1795841099999:LONG",
@@ -2861,6 +2877,42 @@
       "hit1r": false,
       "result_r": -1,
       "exit_time": 1795842899999
+    },
+    {
+      "id": "BTCUSDT:15m:1795949999999:SHORT",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1795949999999,
+      "entry": 58513.88,
+      "stop": 58946.30142857143,
+      "r1": 58081.458571428564,
+      "r2": 57649.03714285713,
+      "relok": 100,
+      "iqe": 100,
+      "status": "ABERTA",
+      "checked_to": 1795949999999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "BNBUSDT:15m:1795949999999:SHORT",
+      "symbol": "BNBUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1795949999999,
+      "entry": 542.67,
+      "stop": 553.6412142857143,
+      "r1": 531.6987857142856,
+      "r2": 520.7275714285712,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1795949999999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
