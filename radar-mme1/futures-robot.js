@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {analyze, egiFreshness, egiRiskGate} = require('./engine-original.js');
 const ROOT = path.resolve(__dirname, '..');
-const DIR = path.join(ROOT, 'data');
+const DIR = path.join(ROOT, 'data', 'futures-recovery-20261129');
 const FILE = {
   latest: path.join(DIR, 'radar-mme1-futures-latest.json'),
   history: path.join(DIR, 'radar-mme1-futures-history.json'),
@@ -23,7 +23,9 @@ const WATCH = [
   {symbol:'BTCUSDT', name:'Bitcoin (referência)', group:'REFERENCIA'}
 ];
 const TF = ['15m','1h','2h','4h'];
-const BASES = ['https://fapi.binance.com','https://fapi1.binance.com'];
+const BASE = 'https://fapi.binance.com';
+const attempts=[];
+const DURATIONS={'15m':900000,'1h':3600000,'2h':7200000,'4h':14400000};
 const MIN_RELOK = 97;
 const TOPIC = 'RadarMME1_11';
 const sleep = ms => new Promise(r => setTimeout(r,ms));
@@ -33,26 +35,42 @@ function n(x) {const v=Number(x); return Number.isFinite(v)?v:null;}
 function closedBars(bars,now=Date.now()) {
   return (bars||[]).filter(k => Number(k[6])<=now-1400 && Number(k[6])>0);
 }
-async function api(endpoint,params={}) {
+async function api(endpoint,params={},request=fetch,pause=sleep,diagnostics=attempts) {
   const qs=new URLSearchParams(params).toString();
   let last;
-  for(const host of BASES) {
-    for(let a=0;a<2;a++) {
-      try {
-        const response=await fetch(host+endpoint+(qs?'?'+qs:''),{signal:AbortSignal.timeout(15000),headers:{'User-Agent':'RadarMME1-EGI-Multimercados-LAB/1.1'}});
-        if(response.status===451) throw new Error('HTTP 451: acesso Binance Futures restrito por região');
-        if(response.status===429 || response.status===418) {last=new Error('HTTP '+response.status);await sleep(1800);continue;}
-        if(!response.ok) throw new Error('HTTP '+response.status);
-        // Alguns endpoints retornam HTTP 200 com corpo vazio/truncado.
-        // Registrar a falha real e tentar o outro host, sem criar precos ficticios.
-        const raw=await response.text();
-        if(!raw.trim())throw new Error('Resposta vazia HTTP '+response.status+' de '+host+endpoint);
-        try {return JSON.parse(raw);}
-        catch {throw new Error('JSON invalido HTTP '+response.status+' de '+host+endpoint+' ('+raw.length+' caracteres)');}
-      } catch(err) {last=err; if(String(err.message).includes('451')) break;}
-    }
+  for(let a=0;a<2;a++){
+    const entry={endpoint,params,host:BASE,attempt:a+1,at:new Date().toISOString()};
+    diagnostics.push(entry);
+    try {
+      const r=await request(BASE+endpoint+(qs?'?'+qs:''),{signal:AbortSignal.timeout(15000),headers:{Accept:'application/json','User-Agent':'RadarMME1-EGI-LAB/1.3'}});
+      entry.http=r.status;
+      if([401,403,418,429,451].includes(r.status)){const e=Error('HTTP '+r.status+' - coleta suspensa');e.terminal=true;throw e;}
+      if(r.status!==200)throw Error('HTTP '+r.status);
+      const raw=await r.text();entry.bytes=raw.length;
+      if(!raw.trim())throw Error('Resposta vazia HTTP 200');
+      const data=JSON.parse(raw);
+      if(endpoint.endsWith('/exchangeInfo') ? !Array.isArray(data?.symbols)||!data.symbols.length : !Array.isArray(data)||!data.length)throw Error('Formato vazio ou invalido');
+      entry.ok=true;return data;
+    }catch(e){entry.ok=false;entry.error=String(e.message);last=e;if(e.terminal)break;if(a===0)await pause(1000);}
   }
-  throw new Error(endpoint+': '+(last?.message||'falha na API'));
+  const error=Error(endpoint+': '+(last?.message||'falha na API'));error.terminal=last?.terminal;throw error;
+}
+function validateBars(bars,tf,now=Date.now()){
+  const step=DURATIONS[tf];
+  if(!step||!Array.isArray(bars))throw Error('Serie invalida');
+  const expected=Math.floor(now/step)*step-1;
+  const closed=[];let prev=null;
+  for(const k of bars){
+    if(!Array.isArray(k)||k.length<7||k.slice(0,7).some(v=>v===null||v===''||!Number.isFinite(Number(v))))throw Error('OHLCV invalido');
+    const [open,o,h,l,c,v,close]=k.slice(0,7).map(Number);
+    if(open%step!==0||close!==open+step-1||o<=0||c<=0||l<=0||h<Math.max(o,c,l)||l>Math.min(o,c)||v<0)throw Error('OHLCV ou timestamp invalido');
+    if(prev!==null&&open!==prev+step)throw Error('Lacuna, duplicidade ou ordem invalida');
+    prev=open;
+    if(close<=now-1400)closed.push(k);
+    else if(open>Math.floor(now/step)*step)throw Error('Candle futuro');
+  }
+  if(closed.length<45||Number(closed.at(-1)[6])!==expected)throw Error('Candles fechados insuficientes ou atrasados');
+  return closed;
 }
 async function gather(jobs,worker,limit=4) {
   const result=[],errors=[]; let i=0;
@@ -60,7 +78,7 @@ async function gather(jobs,worker,limit=4) {
     while(i<jobs.length) {
       const job=jobs[i++];
       try {result.push(await worker(job));}
-      catch(e) {errors.push({symbol:job.symbol,tf:job.tf,error:String(e.message||e).slice(0,180)});}
+      catch(e) {errors.push({symbol:job.symbol,tf:job.tf,error:String(e.message||e).slice(0,180)});if(e.terminal)i=jobs.length;}
     }
   }));
   return {result,errors};
@@ -106,16 +124,7 @@ function evaluateStudy(t,bars) {
   }
   return messages;
 }
-async function notify(message) {
-  if(process.env.NTFY_ENABLED==='false')return false;
-  const topic=process.env.NTFY_TOPIC||TOPIC;
-  if(!/^[A-Za-z0-9_-]{4,70}$/.test(topic))throw Error('Tópico ntfy inválido');
-  const r=await fetch('https://ntfy.sh/'+topic,{
-    method:'POST',headers:{'Content-Type':'text/plain; charset=utf-8','Title':'RadarMME1 MULTIMERCADOS LAB','Priority':'3'},
-    body:message,signal:AbortSignal.timeout(12000)});
-  if(!r.ok)throw Error('ntfy HTTP '+r.status);
-  return true;
-}
+async function notify(){return false;} // LAB: nenhuma notificacao externa.
 function describe(r,meta,bookOK) {
   const guard=egiRiskGate(r,0.13);
   return {symbol:r.symbol,name:meta.name,group:meta.group,source:'Binance Futures USD-M',
@@ -131,20 +140,21 @@ async function run() {
   const now=new Date().toISOString();
   const state=load(FILE.state,{initialized:false,status:{},pending:[],trades:[],events:[]});
   const previous=load(FILE.latest,null);
+  const health={lastAttempt:now,lastSuccess:previous?.health?.lastSuccess||null};
+  function fail(status,extra={}) {
+    save(FILE.latest,{app:'RadarMME1 Futures LAB V1.3',generated_at_utc:now,status,source:'Binance USD-M Futures',health,errors,notes,attempts,readings:[],...extra});
+    console.error(JSON.stringify({status,health,errors,attempts}));process.exitCode=1;
+  }
   const errors=[],notes=[];
   let info,book24,volume24;
   try {
-    [info,book24,volume24]=await Promise.all([
-      api('/fapi/v1/exchangeInfo'),api('/fapi/v1/ticker/bookTicker'),api('/fapi/v1/ticker/24hr')]);
+    info=await api('/fapi/v1/exchangeInfo');
+    book24=await api('/fapi/v1/ticker/bookTicker');
+    volume24=await api('/fapi/v1/ticker/24hr');
     if(!Array.isArray(info.symbols)||!Array.isArray(book24)||!Array.isArray(volume24))throw Error('Resposta Binance Futures inválida');
   } catch(e) {
     errors.push({error:String(e.message||e)});
-    // Nunca publicar dados antigos como dados atuais.
-    save(FILE.latest,{app:'RadarMME1 Multimercados LAB V1.1',generated_at_utc:now,
-      status:'FONTE_INDISPONIVEL',source:'Binance USD-M Futures',errors,
-      readings:[],last_good_utc:previous?.status==='OK'?previous.generated_at_utc:previous?.last_good_utc||null});
-    process.exitCode=1;
-    console.error(errors[0].error);
+    fail('FONTE_INDISPONIVEL');
     return;
   }
   const listed=new Map(info.symbols.map(x=>[x.symbol,x]));
@@ -155,10 +165,10 @@ async function run() {
   const jobs=available.flatMap(x=>TF.map(tf=>({...x,tf})));
   const result=await gather(jobs,async job=>{
     const bars=await api('/fapi/v1/klines',{symbol:job.symbol,interval:job.tf,limit:100});
-    if(!Array.isArray(bars)||bars.length<45)throw Error('Candles incompletos');
-    return {job,bars};
+    return {job,bars:validateBars(bars,job.tf,Date.parse(now))};
   });
   errors.push(...result.errors);
+  if(errors.length||available.length!==WATCH.length||result.result.length!==WATCH.length*TF.length){fail('PARCIAL',{expected_series:WATCH.length*TF.length,validated_series:result.result.length});return;}
   const grouped={};
   for(const item of result.result){(grouped[item.job.symbol]??={})[item.job.tf]=item.bars;}
   const readings=[],events=[],status={};
@@ -206,10 +216,12 @@ async function run() {
     }
     readings.push(row);
   }
+  if(readings.length!==WATCH.length||readings.some(r=>!r.book_ok||!['1h','2h','4h'].every(tf=>r.context[tf]))){errors.push({error:'Analise ou livro incompleto'});fail('PARCIAL');return;}
   for(const t of studies) {
     if(t.status!=='ABERTA')continue;
     const bars=grouped[t.symbol]?.['15m'];
-    if(bars)events.push(...evaluateStudy(t,bars));
+    if(bars&&Number(bars[0][6])<=t.checked_to+900000)events.push(...evaluateStudy(t,bars));
+    else notes.push('Auditoria pendente por lacuna historica: '+t.id);
   }
   const pending=[...(Array.isArray(state.pending)?state.pending:[]),...events];
   const unsent=[];
@@ -223,7 +235,7 @@ async function run() {
   const equities=readings.filter(x=>x.group==='ACOES');
   const stockUp=equities.filter(x=>x.context['1h']?.state==='LONG').length;
   const stockDown=equities.filter(x=>x.context['1h']?.state==='SHORT').length;
-  const snapshot={app:'RadarMME1 Multimercados LAB V1.1',generated_at_utc:now,
+  const snapshot={app:'RadarMME1 Futures LAB V1.3',generated_at_utc:now,health:{...health,lastSuccess:now},attempts,
     source:'Binance USD-M Futures /fapi/v1',status:readings.length===WATCH.length&&!errors.length?'OK':'PARCIAL',
     tf:'15m',contexts:['1h','2h','4h'],topic:TOPIC,expected_assets:WATCH.length,
     analyzed_assets:readings.length,watchlist:WATCH,readings,btc,
@@ -233,7 +245,7 @@ async function run() {
     open_studies:studies.filter(x=>x.status==='ABERTA').length,trades:studies.slice(-100),
     errors,notes,warning:'Contratos derivados. Correlação histórica não é previsão. Sinais simulados, sem ordens ou garantia de ganho.'};
   state.initialized=true;state.status={...(state.status||{}),...status};
-  state.pending=unsent.slice(-40);state.trades=studies.slice(-200);state.events=state.events.slice(-250);
+  state.pending=unsent;state.trades=studies;state.events=state.events;
   state.last_checked=now;
   save(FILE.latest,snapshot);
   save(FILE.history,{events:state.events,trades:state.trades});
@@ -243,4 +255,4 @@ async function run() {
   if(!readings.length)process.exitCode=1;
 }
 if(require.main===module)run().catch(e=>{console.error(e);process.exitCode=1;});
-module.exports={WATCH,TF,pearson,correlate1h,eligible,evaluateStudy,closedBars};
+module.exports={WATCH,TF,pearson,correlate1h,eligible,evaluateStudy,closedBars,api,validateBars};

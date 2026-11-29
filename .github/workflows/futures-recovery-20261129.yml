@@ -1,0 +1,43 @@
+name: Futures Recovery LAB 20261129
+on:
+  push:
+    branches: [lab/futures-recovery-20261129]
+    paths: ['radar-mme1/futures-robot.js','radar-mme1/test_futures_recovery.js','.github/workflows/futures-recovery-20261129.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: futures-recovery-20261129
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/lab/futures-recovery-20261129'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      NTFY_ENABLED: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Autotestes
+        run: |
+          node radar-mme1/test_robot.js
+          node radar-mme1/test_futures.js
+          node radar-mme1/test_futures_recovery.js
+      - name: Coleta real Binance Futures
+        run: node radar-mme1/futures-robot.js
+      - name: Persistir diagnostico somente LAB
+        if: always()
+        run: |
+          test "$GITHUB_REF" = "refs/heads/lab/futures-recovery-20261129"
+          if test -d data/futures-recovery-20261129; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- data/futures-recovery-20261129/
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(futures-lab): persistir diagnostico real"
+              git push origin HEAD:refs/heads/lab/futures-recovery-20261129
+            fi
+          fi
