@@ -1,0 +1,29 @@
+{
+  "app": "RadarMME1 Futures LAB V1.3",
+  "generated_at_utc": "2026-11-29T20:17:28.159Z",
+  "status": "FONTE_INDISPONIVEL",
+  "source": "Binance USD-M Futures",
+  "health": {
+    "lastAttempt": "2026-11-29T20:17:28.159Z",
+    "lastSuccess": null
+  },
+  "errors": [
+    {
+      "error": "/fapi/v1/exchangeInfo: HTTP 451 - coleta suspensa"
+    }
+  ],
+  "notes": [],
+  "attempts": [
+    {
+      "endpoint": "/fapi/v1/exchangeInfo",
+      "params": {},
+      "host": "https://fapi.binance.com",
+      "attempt": 1,
+      "at": "2026-11-29T20:17:28.159Z",
+      "http": 451,
+      "ok": false,
+      "error": "HTTP 451 - coleta suspensa"
+    }
+  ],
+  "readings": []
+}
