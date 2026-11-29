@@ -7864,7 +7864,20 @@
     "support": 0.1447,
     "resistance": 0.1539,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1795903199999,
+        "change_pct": 0.13822,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1795910399999,
+        "change_pct": 0.69109,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "AVAXUSDT:2h:1795895999999:SWEEP_LOW",
@@ -7877,7 +7890,20 @@
     "support": 6.43,
     "resistance": 6.822,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1795903199999,
+        "change_pct": 0.04659,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1795910399999,
+        "change_pct": 0.46591,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "SUIUSDT:2h:1795895999999:SWEEP_LOW",
@@ -7890,7 +7916,20 @@
     "support": 0.654,
     "resistance": 0.6931,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1795903199999,
+        "change_pct": -0.30516,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1795910399999,
+        "change_pct": 0.03052,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "PEPEUSDT:2h:1795895999999:SWEEP_LOW",
@@ -7903,6 +7942,19 @@
     "support": 3.37e-06,
     "resistance": 3.67e-06,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1795903199999,
+        "change_pct": -1.17994,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1795910399999,
+        "change_pct": -0.29499,
+        "direction_favorable": false
+      }
+    }
   }
 ]
