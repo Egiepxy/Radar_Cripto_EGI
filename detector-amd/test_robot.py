@@ -30,6 +30,22 @@ class RobotRulesTest(unittest.TestCase):
         self.assertFalse(mod.should_notify_amd("SOLUSDT", row, "2h",
                                                event, set(), set()))
 
+    def test_latest_closed_and_gap(self):
+        step=900000; close=step*100-1; now=close+2000
+        rows=[{"time":close-(49-i)*step,"open":100,"high":101,"low":99,"close":100,"volume":10} for i in range(50)]
+        self.assertEqual(mod.validate_rows(rows,"15m",now),rows)
+        with self.assertRaisesRegex(ValueError,"esperado"):
+            mod.validate_rows(rows,"15m",now+step)
+        with self.assertRaisesRegex(ValueError,"lacuna"):
+            mod.validate_rows(rows[:20]+rows[21:],"15m",now)
+        with self.assertRaisesRegex(ValueError,"duplicado"):
+            mod.validate_rows(rows[:20]+[rows[19]]+rows[20:],"15m",now)
+    def test_no_substitution_at_audit_target(self):
+        from unittest.mock import patch
+        event={"symbol":"BTCUSDT","hypothesis":"ALTA","close_time":0,"reference_price":100,"audit":{}}
+        with patch.object(mod,"NOW",return_value=3*3600000):
+            mod.update_audits([event],{"BTCUSDT":{"15m":[{"time":2*3600000+900000,"close":110}]}})
+        self.assertEqual(event["audit"]["2h"],{"status":"SEM AMOSTRA"})
     def test_rsi_range(self):
         prices = list(range(100, 150))
         self.assertAlmostEqual(mod.rsi(prices), 100)

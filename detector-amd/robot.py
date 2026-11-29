@@ -21,6 +21,7 @@ SYMBOLS = ("BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT", "LINKUSDT",
            "SUIUSDT", "NEARUSDT", "WLDUSDT", "ETHFIUSDT", "TIAUSDT",
            "PEPEUSDT", "FLOKIUSDT", "RAYUSDT")
 FRAMES = ("15m", "1h", "2h", "4h", "1d")
+FRAME_MS = dict(zip(FRAMES, (900000,3600000,7200000,14400000,86400000)))
 WEIGHTS = {"15m": 1, "1h": 1.5, "2h": 2.5, "4h": 3, "1d": 2}
 HOSTS = ("https://data-api.binance.vision", "https://api.binance.com")
 THRESHOLD = 0.5  # pontos percentuais
@@ -30,7 +31,7 @@ NOW = lambda: int(time.time() * 1000)
 def load(path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
-    except (FileNotFoundError, ValueError):
+    except FileNotFoundError:
         return default
 
 
@@ -39,6 +40,21 @@ def write(path, obj):
     temp = path.with_name(path.name + ".tmp")
     temp.write_text(json.dumps(obj, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     temp.replace(path)
+
+
+def validate_rows(rows, frame, now):
+    step = FRAME_MS[frame]
+    expected = ((now - 1000 + 1) // step) * step - 1
+    if len(rows) < 45:
+        raise ValueError("menos de 45 candles fechados")
+    if rows[-1]["time"] != expected:
+        raise ValueError("candle fechado esperado ausente")
+    for i,r in enumerate(rows):
+        if (r["time"] % step != step-1 or not all(math.isfinite(r[k]) for k in ("open","high","low","close","volume"))
+            or not 0 < r["low"] <= min(r["open"],r["close"]) <= max(r["open"],r["close"]) <= r["high"]
+            or r["volume"] < 0 or (i and r["time"]-rows[i-1]["time"] != step)):
+            raise ValueError("candle inválido, duplicado ou lacuna")
+    return rows
 
 
 def fetch(symbol, frame):
@@ -53,12 +69,11 @@ def fetch(symbol, frame):
             if not isinstance(raw, list):
                 raise ValueError("retorno não é lista")
             # Não analisar a vela ainda aberta.
+            now = NOW()
             rows = [{"time": int(k[6]), "open": float(k[1]), "high": float(k[2]),
                      "low": float(k[3]), "close": float(k[4]), "volume": float(k[5])}
-                    for k in raw if int(k[6]) <= NOW() - 1000]
-            if len(rows) < 45:
-                raise ValueError("menos de 45 candles fechados")
-            return rows
+                    for k in raw if int(k[6]) <= now - 1000]
+            return validate_rows(rows, frame, now)
         except (ValueError, TypeError, urllib.error.URLError, TimeoutError, OSError) as exc:
             errors.append(type(exc).__name__ + ":" + str(exc)[:100])
     raise RuntimeError(symbol + " " + frame + " " + " | ".join(errors))
@@ -194,10 +209,10 @@ def update_audits(history, raw):
             target = event["close_time"] + hours * 3600000
             if NOW() < target:
                 continue
-            eligible = next((k for k in candles if k["time"] >= target), None)
+            eligible = next((k for k in candles if k["time"] == target), None)
             if eligible is None:
                 # Não substituir o horário solicitado pelo preço de hoje.
-                if candles[-1]["time"] > target + 3600000:
+                if candles[-1]["time"] >= target:
                     event["audit"][label] = {"status": "SEM AMOSTRA"}
                     changes = True
                 continue
@@ -258,13 +273,13 @@ def run():
             try:
                 raw[symbol][frame] = future.result()
             except Exception as exc:
-                errors.append(str(exc)[:230])
+                errors.append(f'{symbol}|{frame}: '+str(exc)[:200])
     readings, ranking, btc_regime = build(raw)
     state = load(STATE, {"bootstrapped": False, "regime": None, "strength_classes": {},
                          "pending": [], "last_bucket": None})
     history = load(HISTORY, [])
     if not isinstance(history, list):
-        history = []
+        raise ValueError("Histórico inválido; recuperação manual necessária")
     seen = {e["id"] for e in history}
     initial = not state.get("bootstrapped", False)
     changes = update_audits(history, raw)
@@ -319,6 +334,9 @@ def run():
             pending.append(msg)
     pending = pending[-25:]
     remaining = []
+    if os.getenv('NTFY_ENABLED','false').lower() != 'true':
+        remaining = list(state.get('pending', []))
+        pending = []  # LAB: no delivery and no mutation of the prior queue
     for msg in pending:
         try:
             if not send_ntfy(msg):
@@ -327,14 +345,20 @@ def run():
             print("Falha ntfy (será repetida):", exc)
             remaining.append(msg)
     bucket = NOW() // 3600000
-    should_publish = initial or bucket != state.get("last_bucket") or changes or alerts or bool(pending)
+    should_publish = True  # LAB: record each real attempted collection, even if no new signal
     state.update({"bootstrapped": True, "regime": btc_regime["name"],
                   "strength_classes": new_classes, "pending": remaining,
                   "last_bucket": bucket})
-    history = history[-250:]
+    # LAB: keep full existing history; never truncate
     if should_publish:
-        snapshot = {"app": "Robô Detector AMD EGI V1.1 LAB • 20 ativos",
-                    "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
+        previous = load(LATEST, {})
+        stamp = dt.datetime.now(dt.timezone.utc).isoformat()
+        complete = len(readings)==len(SYMBOLS) and not errors
+        snapshot = {"app": "Robô Detector AMD EGI V1.2 LAB • 20 ativos",
+                    "health":{"lastAttempt":stamp,"lastSuccess":stamp if complete else previous.get("health",{}).get("lastSuccess"),"status":"OK" if complete else "DEGRADED"},
+                    "notification":{"mode":"DISABLED" if os.getenv("NTFY_ENABLED","false").lower()!="true" else "ENABLED","candidateCount":len(alerts)},
+                    "execution":"NONE",
+                    "generated_at_utc": stamp,
                     "source": "Binance Spot - candles fechados",
                     "timeframes": list(FRAMES), "btc_regime": btc_regime,
                     "readings": readings, "ranking": ranking,

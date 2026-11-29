@@ -1,0 +1,52 @@
+name: AMD BTC V1.2 LAB - regularidade
+on:
+  push:
+    branches: ['lab/regularidade-20261129']
+    paths: ['.github/workflows/amd-regularidade-lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: amd-regularidade-lab
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref_name == 'lab/regularidade-20261129'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s detector-amd -p "test_*.py" -v
+      - name: Collect public closed candles with alerts disabled
+        env:
+          NTFY_ENABLED: 'false'
+        run: python detector-amd/robot.py
+      - name: Verify historical events and coverage
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          def prior(p):return json.loads(subprocess.check_output(['git','show','HEAD:'+p]))
+          p='data/detector-amd-history.json'
+          old=prior(p);new=json.load(open(p));s=json.load(open('data/detector-amd-latest.json'))
+          prior_state=prior('data/detector-amd-state.json');state=json.load(open('data/detector-amd-state.json'))
+          assert state.get('pending',[])==prior_state.get('pending',[]),'Prior notification queue changed'
+          byid={x['id']:x for x in new};assert len(byid)==len(new)
+          for x in old:
+              y=byid[x['id']]
+              assert {k:v for k,v in y.items() if k!='audit'}=={k:v for k,v in x.items() if k!='audit'}
+              assert all(y['audit'].get(k)==v for k,v in x['audit'].items())
+          assert s['expected_assets']==20 and s['collected_assets']==20 and not s['errors']
+          assert s['health']['lastSuccess']==s['generated_at_utc']
+          assert s['notification']['mode']=='DISABLED' and s['execution']=='NONE'
+          print(json.dumps({'before':len(old),'after':len(new),'collectedAssets':s['collected_assets'],'lastSuccess':s['health']['lastSuccess'],'historyPreserved':True,'ntfyDisabled':True}))
+          PY
+      - name: Persist only LAB
+        run: |
+          test "$GITHUB_REF_NAME" = 'lab/regularidade-20261129'
+          git config user.name 'egi-lab-bot'
+          git config user.email 'egi-lab-bot@users.noreply.github.com'
+          git add data/detector-amd-latest.json data/detector-amd-history.json data/detector-amd-state.json
+          if ! git diff --cached --quiet; then git commit -m 'LAB AMD validated collection'; git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; fi
