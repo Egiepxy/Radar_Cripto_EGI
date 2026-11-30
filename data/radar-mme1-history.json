@@ -2574,11 +2574,11 @@
       "r2": 3691.007357142856,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1795978799999,
+      "status": "2R",
+      "checked_to": 1795994999999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": 2,
+      "exit_time": 1795994999999
     },
     {
       "id": "SUIUSDT:15m:1795646699999:LONG",
@@ -2610,11 +2610,11 @@
       "r2": 3688.122857142858,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1795874399999,
+      "status": "2R",
+      "checked_to": 1795994999999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": 2,
+      "exit_time": 1795994999999
     },
     {
       "id": "XRPUSDT:15m:1795667399999:LONG",
@@ -2934,11 +2934,11 @@
       "r2": 0.9647799999999997,
       "relok": 99,
       "iqe": 99,
-      "status": "ABERTA",
-      "checked_to": 1795978799999,
+      "status": "STOP",
+      "checked_to": 1795984199999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1795984199999
     }
   ]
 }
