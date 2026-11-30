@@ -911,6 +911,14 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 100
+    },
+    {
+      "id": "NVDABUSDT:15m:1796081399999:LONG",
+      "time": 1796081399999,
+      "symbol": "NVDABUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
     }
   ],
   "trades": [
@@ -2960,8 +2968,26 @@
       "r2": 58433.30057142858,
       "relok": 100,
       "iqe": 100,
+      "status": "2R",
+      "checked_to": 1796063399999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796063399999
+    },
+    {
+      "id": "NVDABUSDT:15m:1796081399999:LONG",
+      "symbol": "NVDABUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1796081399999,
+      "entry": 152.33,
+      "stop": 151.37389285714286,
+      "r1": 153.28610714285716,
+      "r2": 154.2422142857143,
+      "relok": 98,
+      "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1796034599999,
+      "checked_to": 1796081399999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
