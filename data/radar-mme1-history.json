@@ -919,6 +919,14 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 98
+    },
+    {
+      "id": "BTCUSDT:15m:1796127299999:LONG",
+      "time": 1796127299999,
+      "symbol": "BTCUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 100
     }
   ],
   "trades": [
@@ -2986,8 +2994,26 @@
       "r2": 154.2422142857143,
       "relok": 98,
       "iqe": 98,
+      "status": "2R",
+      "checked_to": 1796093999999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796093999999
+    },
+    {
+      "id": "BTCUSDT:15m:1796127299999:LONG",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1796127299999,
+      "entry": 61299.74,
+      "stop": 60894.740178571425,
+      "r1": 61704.73982142857,
+      "r2": 62109.739642857145,
+      "relok": 100,
+      "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1796081399999,
+      "checked_to": 1796127299999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
