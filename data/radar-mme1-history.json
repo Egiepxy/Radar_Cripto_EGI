@@ -3312,11 +3312,11 @@
       "r2": 59.865642857142845,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796457599999,
+      "status": "STOP",
+      "checked_to": 1796462999999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796462999999
     },
     {
       "id": "SOXLBUSDT:15m:1796457599999:LONG",
@@ -3330,11 +3330,11 @@
       "r2": 38.96885714285714,
       "relok": 99,
       "iqe": 99,
-      "status": "ABERTA",
-      "checked_to": 1796457599999,
+      "status": "STOP",
+      "checked_to": 1796467499999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796467499999
     },
     {
       "id": "LTCUSDT:15m:1796457599999:SHORT",
@@ -3348,11 +3348,11 @@
       "r2": 33.07214285714286,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1796457599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1796467499999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796467499999
     },
     {
       "id": "XLMUSDT:15m:1796457599999:LONG",
@@ -3366,11 +3366,11 @@
       "r2": 0.10775285714285715,
       "relok": 97,
       "iqe": 97,
-      "status": "ABERTA",
-      "checked_to": 1796457599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1796460299999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796460299999
     },
     {
       "id": "HBARUSDT:15m:1796457599999:LONG",
@@ -3384,11 +3384,11 @@
       "r2": 0.04640592857142857,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1796457599999,
+      "status": "STOP",
+      "checked_to": 1796467499999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796467499999
     },
     {
       "id": "CRCLBUSDT:15m:1796457599999:LONG",
@@ -3402,11 +3402,11 @@
       "r2": 44.337142857142865,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1796457599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "STOP",
+      "checked_to": 1796462999999,
+      "hit1r": true,
+      "result_r": -1,
+      "exit_time": 1796462999999
     }
   ]
 }
