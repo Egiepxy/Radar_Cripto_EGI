@@ -7754,7 +7754,20 @@
     "support": 2.667,
     "resistance": 3.559,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1796450399999,
+        "change_pct": 0.90188,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1796457599999,
+        "change_pct": 3.21068,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "NEARUSDT:4h:1796443199999:SWEEP_LOW",
@@ -7767,6 +7780,19 @@
     "support": 2.7,
     "resistance": 3.559,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1796450399999,
+        "change_pct": 0.90188,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1796457599999,
+        "change_pct": 3.21068,
+        "direction_favorable": true
+      }
+    }
   }
 ]
