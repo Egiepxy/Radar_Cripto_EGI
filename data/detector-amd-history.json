@@ -7958,6 +7958,12 @@
         "observed_close": 1796457599999,
         "change_pct": 3.21068,
         "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1796529599999,
+        "change_pct": 1.76768,
+        "direction_favorable": true
       }
     }
   },
@@ -7983,6 +7989,12 @@
         "status": "MEDIDO",
         "observed_close": 1796457599999,
         "change_pct": 3.21068,
+        "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1796529599999,
+        "change_pct": 1.76768,
         "direction_favorable": true
       }
     }
