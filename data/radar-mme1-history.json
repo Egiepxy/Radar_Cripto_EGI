@@ -3484,11 +3484,11 @@
       "r2": 60.04292857142856,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796529599999,
+      "status": "STOP",
+      "checked_to": 1796532299999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796532299999
     },
     {
       "id": "XRPUSDT:15m:1796529599999:LONG",
@@ -3502,11 +3502,11 @@
       "r2": 0.755375,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796529599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1796555699999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796555699999
     },
     {
       "id": "NEARUSDT:15m:1796529599999:LONG",
@@ -3520,11 +3520,11 @@
       "r2": 2.901092857142858,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796529599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1796553899999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796553899999
     },
     {
       "id": "DOGEUSDT:15m:1796529599999:LONG",
@@ -3538,11 +3538,11 @@
       "r2": 0.04648142857142856,
       "relok": 99,
       "iqe": 99,
-      "status": "ABERTA",
-      "checked_to": 1796529599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1796551199999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796551199999
     },
     {
       "id": "SUIUSDT:15m:1796529599999:LONG",
@@ -3556,11 +3556,11 @@
       "r2": 0.5758785714285716,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1796529599999,
+      "status": "STOP",
+      "checked_to": 1796534099999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796534099999
     },
     {
       "id": "LINKUSDT:15m:1796529599999:LONG",
@@ -3574,11 +3574,11 @@
       "r2": 7.6057571428571435,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1796529599999,
+      "status": "STOP",
+      "checked_to": 1796535899999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796535899999
     },
     {
       "id": "TAOUSDT:15m:1796529599999:LONG",
@@ -3592,11 +3592,11 @@
       "r2": 151.4578571428571,
       "relok": 97,
       "iqe": 97,
-      "status": "ABERTA",
-      "checked_to": 1796529599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1796552999999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796552999999
     },
     {
       "id": "AVAXUSDT:15m:1796529599999:LONG",
@@ -3610,11 +3610,11 @@
       "r2": 5.56925,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1796529599999,
+      "status": "STOP",
+      "checked_to": 1796532299999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796532299999
     }
   ]
 }
