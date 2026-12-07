@@ -3668,11 +3668,11 @@
       "r2": 47698.06021428572,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796591699999,
+      "status": "STOP",
+      "checked_to": 1796597099999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796597099999
     },
     {
       "id": "ETHUSDT:15m:1796591699999:LONG",
@@ -3686,11 +3686,11 @@
       "r2": 1462.9412142857143,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796591699999,
+      "status": "STOP",
+      "checked_to": 1796595299999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796595299999
     },
     {
       "id": "BNBUSDT:15m:1796591699999:LONG",
@@ -3704,11 +3704,11 @@
       "r2": 471.7316428571429,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796591699999,
+      "status": "STOP",
+      "checked_to": 1796597099999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796597099999
     },
     {
       "id": "HYPEUSDT:15m:1796591699999:LONG",
@@ -3722,11 +3722,11 @@
       "r2": 63.517142857142865,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1796591699999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "STOP",
+      "checked_to": 1796597099999,
+      "hit1r": true,
+      "result_r": -1,
+      "exit_time": 1796597099999
     },
     {
       "id": "UNIUSDT:15m:1796591699999:LONG",
@@ -3740,11 +3740,11 @@
       "r2": 4.1122999999999985,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1796591699999,
+      "status": "STOP",
+      "checked_to": 1796595299999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1796595299999
     }
   ]
 }
