@@ -1151,6 +1151,30 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 98
+    },
+    {
+      "id": "BTCUSDT:15m:1796696999999:SHORT",
+      "time": 1796696999999,
+      "symbol": "BTCUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 100
+    },
+    {
+      "id": "ETHUSDT:15m:1796696999999:SHORT",
+      "time": 1796696999999,
+      "symbol": "ETHUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 100
+    },
+    {
+      "id": "DOGEUSDT:15m:1796696999999:SHORT",
+      "time": 1796696999999,
+      "symbol": "DOGEUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
@@ -3745,6 +3769,60 @@
       "hit1r": false,
       "result_r": -1,
       "exit_time": 1796595299999
+    },
+    {
+      "id": "BTCUSDT:15m:1796696999999:SHORT",
+      "symbol": "BTCUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1796696999999,
+      "entry": 47180,
+      "stop": 48127.15967857143,
+      "r1": 46232.84032142857,
+      "r2": 45285.68064285714,
+      "relok": 100,
+      "iqe": 100,
+      "status": "ABERTA",
+      "checked_to": 1796696999999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "ETHUSDT:15m:1796696999999:SHORT",
+      "symbol": "ETHUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1796696999999,
+      "entry": 1438.57,
+      "stop": 1464.6053571428572,
+      "r1": 1412.5346428571427,
+      "r2": 1386.4992857142854,
+      "relok": 100,
+      "iqe": 100,
+      "status": "ABERTA",
+      "checked_to": 1796696999999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "DOGEUSDT:15m:1796696999999:SHORT",
+      "symbol": "DOGEUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1796696999999,
+      "entry": 0.04845,
+      "stop": 0.04923589285714286,
+      "r1": 0.04766410714285714,
+      "r2": 0.04687821428571428,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1796696999999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
