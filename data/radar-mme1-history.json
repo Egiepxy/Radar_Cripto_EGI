@@ -3930,11 +3930,11 @@
       "r2": 49499.27892857142,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796816699999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1796820299999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796820299999
     },
     {
       "id": "ETHUSDT:15m:1796816699999:LONG",
@@ -3948,11 +3948,11 @@
       "r2": 1466.2977142857146,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1796816699999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1796820299999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1796820299999
     }
   ]
 }
