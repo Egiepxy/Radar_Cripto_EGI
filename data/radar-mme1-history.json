@@ -1239,6 +1239,14 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 98
+    },
+    {
+      "id": "LTCUSDT:15m:1797091199999:LONG",
+      "time": 1797091199999,
+      "symbol": "LTCUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
     }
   ],
   "trades": [
@@ -3990,11 +3998,11 @@
       "r2": 726.7275,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797038099999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1797044399999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1797044399999
     },
     {
       "id": "BNBUSDT:15m:1797038099999:LONG",
@@ -4009,8 +4017,8 @@
       "relok": 97,
       "iqe": 97,
       "status": "ABERTA",
-      "checked_to": 1797038099999,
-      "hit1r": false,
+      "checked_to": 1797091199999,
+      "hit1r": true,
       "result_r": null,
       "exit_time": null
     },
@@ -4027,7 +4035,25 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797038099999,
+      "checked_to": 1797091199999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "LTCUSDT:15m:1797091199999:LONG",
+      "symbol": "LTCUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797091199999,
+      "entry": 39.43,
+      "stop": 38.71060714285714,
+      "r1": 40.14939285714286,
+      "r2": 40.868785714285714,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797091199999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
