@@ -1255,6 +1255,30 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 100
+    },
+    {
+      "id": "SOLUSDT:15m:1797242399999:SHORT",
+      "time": 1797242399999,
+      "symbol": "SOLUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 100
+    },
+    {
+      "id": "XRPUSDT:15m:1797242399999:SHORT",
+      "time": 1797242399999,
+      "symbol": "XRPUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 99
+    },
+    {
+      "id": "DOGEUSDT:15m:1797242399999:SHORT",
+      "time": 1797242399999,
+      "symbol": "DOGEUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
@@ -4043,7 +4067,7 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797091199999,
+      "checked_to": 1797242399999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
@@ -4061,7 +4085,7 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797199199999,
+      "checked_to": 1797242399999,
       "hit1r": true,
       "result_r": null,
       "exit_time": null
@@ -4083,6 +4107,60 @@
       "hit1r": false,
       "result_r": -1,
       "exit_time": 1797158699999
+    },
+    {
+      "id": "SOLUSDT:15m:1797242399999:SHORT",
+      "symbol": "SOLUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797242399999,
+      "entry": 57.32,
+      "stop": 58.337178571428566,
+      "r1": 56.302821428571434,
+      "r2": 55.28564285714287,
+      "relok": 100,
+      "iqe": 100,
+      "status": "ABERTA",
+      "checked_to": 1797242399999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "XRPUSDT:15m:1797242399999:SHORT",
+      "symbol": "XRPUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797242399999,
+      "entry": 0.776,
+      "stop": 0.7911792857142856,
+      "r1": 0.7608207142857144,
+      "r2": 0.7456414285714288,
+      "relok": 99,
+      "iqe": 99,
+      "status": "ABERTA",
+      "checked_to": 1797242399999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "DOGEUSDT:15m:1797242399999:SHORT",
+      "symbol": "DOGEUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797242399999,
+      "entry": 0.0474,
+      "stop": 0.048507,
+      "r1": 0.046292999999999994,
+      "r2": 0.04518599999999999,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797242399999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
