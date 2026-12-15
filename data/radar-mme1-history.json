@@ -1279,6 +1279,30 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 98
+    },
+    {
+      "id": "ETHUSDT:15m:1797319799999:SHORT",
+      "time": 1797319799999,
+      "symbol": "ETHUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 100
+    },
+    {
+      "id": "ZECUSDT:15m:1797319799999:SHORT",
+      "time": 1797319799999,
+      "symbol": "ZECUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 100
+    },
+    {
+      "id": "UNIUSDT:15m:1797319799999:SHORT",
+      "time": 1797319799999,
+      "symbol": "UNIUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
@@ -4066,11 +4090,11 @@
       "r2": 147.89364285714282,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797242399999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1797259499999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1797259499999
     },
     {
       "id": "LTCUSDT:15m:1797091199999:LONG",
@@ -4084,11 +4108,11 @@
       "r2": 40.868785714285714,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797242399999,
+      "status": "2R",
+      "checked_to": 1797276599999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": 2,
+      "exit_time": 1797276599999
     },
     {
       "id": "SOLUSDT:15m:1797142499999:LONG",
@@ -4120,11 +4144,11 @@
       "r2": 55.28564285714287,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797242399999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1797288299999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1797288299999
     },
     {
       "id": "XRPUSDT:15m:1797242399999:SHORT",
@@ -4138,11 +4162,11 @@
       "r2": 0.7456414285714288,
       "relok": 99,
       "iqe": 99,
-      "status": "ABERTA",
-      "checked_to": 1797242399999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1797288299999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1797288299999
     },
     {
       "id": "DOGEUSDT:15m:1797242399999:SHORT",
@@ -4156,8 +4180,62 @@
       "r2": 0.04518599999999999,
       "relok": 98,
       "iqe": 98,
+      "status": "2R",
+      "checked_to": 1797289199999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1797289199999
+    },
+    {
+      "id": "ETHUSDT:15m:1797319799999:SHORT",
+      "symbol": "ETHUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797319799999,
+      "entry": 1368.18,
+      "stop": 1384.7838571428572,
+      "r1": 1351.576142857143,
+      "r2": 1334.9722857142858,
+      "relok": 100,
+      "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1797242399999,
+      "checked_to": 1797319799999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "ZECUSDT:15m:1797319799999:SHORT",
+      "symbol": "ZECUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797319799999,
+      "entry": 627.06,
+      "stop": 639.6258214285714,
+      "r1": 614.4941785714285,
+      "r2": 601.9283571428571,
+      "relok": 100,
+      "iqe": 100,
+      "status": "ABERTA",
+      "checked_to": 1797319799999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "UNIUSDT:15m:1797319799999:SHORT",
+      "symbol": "UNIUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797319799999,
+      "entry": 3.759,
+      "stop": 3.8181357142857144,
+      "r1": 3.6998642857142854,
+      "r2": 3.640728571428571,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797319799999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
