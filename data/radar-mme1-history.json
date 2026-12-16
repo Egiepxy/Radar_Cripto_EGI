@@ -1303,6 +1303,14 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 98
+    },
+    {
+      "id": "ETHUSDT:15m:1797459299999:LONG",
+      "time": 1797459299999,
+      "symbol": "ETHUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 100
     }
   ],
   "trades": [
@@ -4239,6 +4247,24 @@
       "hit1r": false,
       "result_r": -1,
       "exit_time": 1797331499999
+    },
+    {
+      "id": "ETHUSDT:15m:1797459299999:LONG",
+      "symbol": "ETHUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797459299999,
+      "entry": 1354.2,
+      "stop": 1347.0005714285714,
+      "r1": 1361.3994285714286,
+      "r2": 1368.5988571428572,
+      "relok": 100,
+      "iqe": 100,
+      "status": "ABERTA",
+      "checked_to": 1797459299999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
