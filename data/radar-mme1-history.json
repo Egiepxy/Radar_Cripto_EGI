@@ -4198,11 +4198,11 @@
       "r2": 1334.9722857142858,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797319799999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "STOP",
+      "checked_to": 1797330599999,
+      "hit1r": true,
+      "result_r": -1,
+      "exit_time": 1797330599999
     },
     {
       "id": "ZECUSDT:15m:1797319799999:SHORT",
@@ -4216,11 +4216,11 @@
       "r2": 601.9283571428571,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797319799999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "STOP",
+      "checked_to": 1797338699999,
+      "hit1r": true,
+      "result_r": -1,
+      "exit_time": 1797338699999
     },
     {
       "id": "UNIUSDT:15m:1797319799999:SHORT",
@@ -4234,11 +4234,11 @@
       "r2": 3.640728571428571,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797319799999,
+      "status": "STOP",
+      "checked_to": 1797331499999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797331499999
     }
   ]
 }
