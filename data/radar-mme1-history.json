@@ -1335,6 +1335,30 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 100
+    },
+    {
+      "id": "SOLUSDT:15m:1797522299999:LONG",
+      "time": 1797522299999,
+      "symbol": "SOLUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 100
+    },
+    {
+      "id": "BNBUSDT:15m:1797522299999:LONG",
+      "time": 1797522299999,
+      "symbol": "BNBUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 97
+    },
+    {
+      "id": "ADAUSDT:15m:1797522299999:LONG",
+      "time": 1797522299999,
+      "symbol": "ADAUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 97
     }
   ],
   "trades": [
@@ -4302,11 +4326,11 @@
       "r2": 0.04633471428571428,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797497099999,
+      "status": "2R",
+      "checked_to": 1797514199999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": 2,
+      "exit_time": 1797514199999
     },
     {
       "id": "BTCUSDT:15m:1797497099999:LONG",
@@ -4320,11 +4344,11 @@
       "r2": 45935.472214285735,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797497099999,
+      "status": "STOP",
+      "checked_to": 1797497999999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797497999999
     },
     {
       "id": "ETHUSDT:15m:1797497099999:LONG",
@@ -4338,8 +4362,62 @@
       "r2": 1429.4744285714287,
       "relok": 100,
       "iqe": 100,
+      "status": "STOP",
+      "checked_to": 1797497999999,
+      "hit1r": false,
+      "result_r": -1,
+      "exit_time": 1797497999999
+    },
+    {
+      "id": "SOLUSDT:15m:1797522299999:LONG",
+      "symbol": "SOLUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797522299999,
+      "entry": 57.24,
+      "stop": 56.51385714285714,
+      "r1": 57.96614285714286,
+      "r2": 58.692285714285724,
+      "relok": 100,
+      "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1797497099999,
+      "checked_to": 1797522299999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "BNBUSDT:15m:1797522299999:LONG",
+      "symbol": "BNBUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797522299999,
+      "entry": 440.4,
+      "stop": 434.59510714285716,
+      "r1": 446.2048928571428,
+      "r2": 452.0097857142856,
+      "relok": 97,
+      "iqe": 97,
+      "status": "ABERTA",
+      "checked_to": 1797522299999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "ADAUSDT:15m:1797522299999:LONG",
+      "symbol": "ADAUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797522299999,
+      "entry": 0.1289,
+      "stop": 0.1269467857142857,
+      "r1": 0.13085321428571428,
+      "r2": 0.13280642857142858,
+      "relok": 97,
+      "iqe": 97,
+      "status": "ABERTA",
+      "checked_to": 1797522299999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
