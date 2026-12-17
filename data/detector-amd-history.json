@@ -7358,7 +7358,20 @@
     "support": 42666.67,
     "resistance": 46185.45,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 2.55183,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": 2.99156,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "BTCUSDT:4h:1797436799999:BREAK_DOWN",
@@ -7371,7 +7384,20 @@
     "support": 43411.0,
     "resistance": 48745.12,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -0.34432,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 2.19872,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "ETHUSDT:2h:1797443999999:SWEEP_LOW",
@@ -7384,7 +7410,20 @@
     "support": 1309.71,
     "resistance": 1422.93,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 2.78905,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": 2.68567,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "ETHUSDT:4h:1797436799999:BREAK_DOWN",
@@ -7397,7 +7436,20 @@
     "support": 1351.2,
     "resistance": 1497.8,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": 0.03042,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 2.82032,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "SOLUSDT:4h:1797436799999:BREAK_DOWN",
@@ -7410,7 +7462,20 @@
     "support": 54.62,
     "resistance": 58.71,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -1.08068,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 0.31675,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "BNBUSDT:2h:1797443999999:SWEEP_LOW",
@@ -7423,7 +7488,20 @@
     "support": 417.38,
     "resistance": 439.95,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 2.2153,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": 2.43085,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "BNBUSDT:4h:1797436799999:SWEEP_LOW",
@@ -7436,7 +7514,20 @@
     "support": 417.57,
     "resistance": 460.0,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -0.28895,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.91995,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "XRPUSDT:4h:1797436799999:BREAK_DOWN",
@@ -7449,7 +7540,20 @@
     "support": 0.7304,
     "resistance": 0.7949,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -0.54107,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.53996,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "LINKUSDT:2h:1797443999999:SWEEP_LOW",
@@ -7462,7 +7566,20 @@
     "support": 6.737,
     "resistance": 7.19,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.9692,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": 1.86556,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "AAVEUSDT:2h:1797443999999:SWEEP_LOW",
@@ -7475,7 +7592,20 @@
     "support": 83.65,
     "resistance": 89.21,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.39601,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": 1.37215,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "AAVEUSDT:4h:1797436799999:BREAK_DOWN",
@@ -7488,7 +7618,20 @@
     "support": 84.19,
     "resistance": 94.81,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -0.13108,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.26311,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "UNIUSDT:4h:1797436799999:SWEEP_LOW",
@@ -7501,7 +7644,20 @@
     "support": 3.715,
     "resistance": 4.089,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -0.45748,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 2.04521,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "ONDOUSDT:4h:1797436799999:SWEEP_LOW",
@@ -7514,7 +7670,20 @@
     "support": 0.1949,
     "resistance": 0.2186,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -0.25419,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.42349,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "SUIUSDT:2h:1797443999999:SWEEP_LOW",
@@ -7527,7 +7696,20 @@
     "support": 0.5148,
     "resistance": 0.5551,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.75879,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": 0.96637,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "SUIUSDT:4h:1797436799999:BREAK_DOWN",
@@ -7540,7 +7722,20 @@
     "support": 0.5214,
     "resistance": 0.5918,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -0.15438,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.6017,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "NEARUSDT:4h:1797436799999:BREAK_DOWN",
@@ -7553,7 +7748,20 @@
     "support": 2.211,
     "resistance": 2.566,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": -0.74315,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 1.85787,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "WLDUSDT:2h:1797443999999:BREAK_UP",
@@ -7566,7 +7774,20 @@
     "support": 0.1837,
     "resistance": 0.1991,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": -4.1,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": -5.6,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "TIAUSDT:2h:1797443999999:BREAK_DOWN",
@@ -7579,7 +7800,20 @@
     "support": 0.2208,
     "resistance": 0.2431,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 2.32983,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": 2.01005,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "FLOKIUSDT:2h:1797443999999:SWEEP_HIGH",
@@ -7592,7 +7826,20 @@
     "support": 1.336e-05,
     "resistance": 1.513e-05,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 0.53583,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797458399999,
+        "change_pct": -0.66979,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "FLOKIUSDT:4h:1797436799999:SWEEP_HIGH",
@@ -7605,6 +7852,19 @@
     "support": 1.336e-05,
     "resistance": 1.486e-05,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797443999999,
+        "change_pct": 2.05058,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797451199999,
+        "change_pct": 2.5974,
+        "direction_favorable": false
+      }
+    }
   }
 ]
