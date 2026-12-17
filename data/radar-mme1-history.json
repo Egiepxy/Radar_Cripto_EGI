@@ -4413,7 +4413,7 @@
       "relok": 100,
       "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1797537599999,
+      "checked_to": 1797550199999,
       "hit1r": true,
       "result_r": null,
       "exit_time": null
@@ -4431,7 +4431,7 @@
       "relok": 97,
       "iqe": 97,
       "status": "ABERTA",
-      "checked_to": 1797537599999,
+      "checked_to": 1797550199999,
       "hit1r": true,
       "result_r": null,
       "exit_time": null
@@ -4449,7 +4449,7 @@
       "relok": 97,
       "iqe": 97,
       "status": "ABERTA",
-      "checked_to": 1797537599999,
+      "checked_to": 1797550199999,
       "hit1r": true,
       "result_r": null,
       "exit_time": null
@@ -4466,11 +4466,11 @@
       "r2": 0.7942364285714285,
       "relok": 99,
       "iqe": 99,
-      "status": "ABERTA",
-      "checked_to": 1797537599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "STOP",
+      "checked_to": 1797546599999,
+      "hit1r": true,
+      "result_r": -1,
+      "exit_time": 1797546599999
     },
     {
       "id": "ENAUSDT:15m:1797537599999:LONG",
@@ -4485,8 +4485,8 @@
       "relok": 97,
       "iqe": 97,
       "status": "ABERTA",
-      "checked_to": 1797537599999,
-      "hit1r": false,
+      "checked_to": 1797550199999,
+      "hit1r": true,
       "result_r": null,
       "exit_time": null
     },
@@ -4502,11 +4502,11 @@
       "r2": 0.049334857142857125,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797537599999,
+      "status": "STOP",
+      "checked_to": 1797550199999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797550199999
     },
     {
       "id": "LTCUSDT:15m:1797537599999:LONG",
@@ -4521,7 +4521,7 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797537599999,
+      "checked_to": 1797550199999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
