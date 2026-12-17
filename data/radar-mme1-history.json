@@ -1311,6 +1311,14 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 100
+    },
+    {
+      "id": "DOGEUSDT:15m:1797475499999:LONG",
+      "time": 1797475499999,
+      "symbol": "DOGEUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
     }
   ],
   "trades": [
@@ -4260,8 +4268,26 @@
       "r2": 1368.5988571428572,
       "relok": 100,
       "iqe": 100,
+      "status": "2R",
+      "checked_to": 1797468299999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1797468299999
+    },
+    {
+      "id": "DOGEUSDT:15m:1797475499999:LONG",
+      "symbol": "DOGEUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797475499999,
+      "entry": 0.04469,
+      "stop": 0.04386764285714286,
+      "r1": 0.04551235714285714,
+      "r2": 0.04633471428571428,
+      "relok": 98,
+      "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797459299999,
+      "checked_to": 1797475499999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
