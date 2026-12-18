@@ -1407,6 +1407,14 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 98
+    },
+    {
+      "id": "ENAUSDT:15m:1797583499999:SHORT",
+      "time": 1797583499999,
+      "symbol": "ENAUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 97
     }
   ],
   "trades": [
@@ -4554,11 +4562,11 @@
       "r2": 0.234005,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797560999999,
+      "status": "STOP",
+      "checked_to": 1797570899999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797570899999
     },
     {
       "id": "SNDKBUSDT:15m:1797560999999:SHORT",
@@ -4573,7 +4581,25 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797560999999,
+      "checked_to": 1797583499999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "ENAUSDT:15m:1797583499999:SHORT",
+      "symbol": "ENAUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797583499999,
+      "entry": 0.1156,
+      "stop": 0.1168167857142857,
+      "r1": 0.11438321428571428,
+      "r2": 0.11316642857142857,
+      "relok": 97,
+      "iqe": 97,
+      "status": "ABERTA",
+      "checked_to": 1797583499999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
