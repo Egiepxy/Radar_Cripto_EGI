@@ -1,37 +1,5 @@
 [
   {
-    "id": "DOGEUSDT:4h:1796284799999:BREAK_DOWN",
-    "symbol": "DOGEUSDT",
-    "timeframe": "4h",
-    "phase": "BREAK_DOWN",
-    "close_time": 1796284799999,
-    "reference_price": 0.05565,
-    "volume_relative": 3.2355230514978066,
-    "support": 0.05617,
-    "resistance": 0.06083,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1796291999999,
-        "change_pct": -2.51572,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1796299199999,
-        "change_pct": -2.98293,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1796371199999,
-        "change_pct": -0.39533,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
     "id": "AVAXUSDT:2h:1796291999999:BREAK_DOWN",
     "symbol": "AVAXUSDT",
     "timeframe": "2h",
@@ -6550,6 +6518,12 @@
         "observed_close": 1797523199999,
         "change_pct": -0.49544,
         "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": -2.68428,
+        "direction_favorable": true
       }
     }
   },
@@ -6575,6 +6549,12 @@
         "status": "MEDIDO",
         "observed_close": 1797523199999,
         "change_pct": 2.24589,
+        "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": 0.39592,
         "direction_favorable": true
       }
     }
@@ -6602,6 +6582,12 @@
         "observed_close": 1797523199999,
         "change_pct": 0.13024,
         "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": -0.97682,
+        "direction_favorable": false
       }
     }
   },
@@ -6627,6 +6613,12 @@
         "status": "MEDIDO",
         "observed_close": 1797523199999,
         "change_pct": 1.04656,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": 1.63692,
         "direction_favorable": false
       }
     }
@@ -6654,6 +6646,12 @@
         "observed_close": 1797523199999,
         "change_pct": -0.31032,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": -1.86191,
+        "direction_favorable": false
       }
     }
   },
@@ -6679,6 +6677,12 @@
         "status": "MEDIDO",
         "observed_close": 1797523199999,
         "change_pct": -0.31032,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": -1.86191,
         "direction_favorable": false
       }
     }
@@ -6706,6 +6710,12 @@
         "observed_close": 1797523199999,
         "change_pct": 0.95602,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": -2.24665,
+        "direction_favorable": true
       }
     }
   },
@@ -6732,6 +6742,12 @@
         "observed_close": 1797523199999,
         "change_pct": 0.17724,
         "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": -0.63807,
+        "direction_favorable": false
       }
     }
   },
@@ -6757,6 +6773,12 @@
         "status": "MEDIDO",
         "observed_close": 1797523199999,
         "change_pct": 15.73034,
+        "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": 8.20713,
         "direction_favorable": true
       }
     }
@@ -6784,6 +6806,12 @@
         "observed_close": 1797523199999,
         "change_pct": 1.72934,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": 2.93714,
+        "direction_favorable": false
       }
     }
   },
@@ -6809,6 +6837,12 @@
         "status": "MEDIDO",
         "observed_close": 1797523199999,
         "change_pct": 1.72934,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": 2.93714,
         "direction_favorable": false
       }
     }
@@ -6836,6 +6870,12 @@
         "observed_close": 1797523199999,
         "change_pct": -2.82051,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": -3.84615,
+        "direction_favorable": false
       }
     }
   },
@@ -6861,6 +6901,12 @@
         "status": "MEDIDO",
         "observed_close": 1797523199999,
         "change_pct": -2.82051,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797595199999,
+        "change_pct": -3.84615,
         "direction_favorable": false
       }
     }
@@ -7707,6 +7753,32 @@
     "volume_relative": 1.4559521910626663,
     "support": 1.336e-05,
     "resistance": 1.561e-05,
+    "hypothesis": "BAIXA",
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797573599999,
+        "change_pct": 0.25991,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797580799999,
+        "change_pct": 6.30279,
+        "direction_favorable": false
+      }
+    }
+  },
+  {
+    "id": "FLOKIUSDT:4h:1797595199999:SWEEP_HIGH",
+    "symbol": "FLOKIUSDT",
+    "timeframe": "4h",
+    "phase": "SWEEP_HIGH",
+    "close_time": 1797595199999,
+    "reference_price": 1.57e-05,
+    "volume_relative": 14.231891689625174,
+    "support": 1.336e-05,
+    "resistance": 1.655e-05,
     "hypothesis": "BAIXA",
     "audit": {}
   }
