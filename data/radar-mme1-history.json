@@ -1415,6 +1415,38 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 97
+    },
+    {
+      "id": "SOLUSDT:15m:1797637499999:LONG",
+      "time": 1797637499999,
+      "symbol": "SOLUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 100
+    },
+    {
+      "id": "NVDABUSDT:15m:1797637499999:LONG",
+      "time": 1797637499999,
+      "symbol": "NVDABUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
+    },
+    {
+      "id": "SOXLBUSDT:15m:1797637499999:LONG",
+      "time": 1797637499999,
+      "symbol": "SOXLBUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
+    },
+    {
+      "id": "HYPEUSDT:15m:1797637499999:LONG",
+      "time": 1797637499999,
+      "symbol": "HYPEUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
     }
   ],
   "trades": [
@@ -4603,6 +4635,78 @@
       "hit1r": true,
       "result_r": 2,
       "exit_time": 1797595199999
+    },
+    {
+      "id": "SOLUSDT:15m:1797637499999:LONG",
+      "symbol": "SOLUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797637499999,
+      "entry": 57.83,
+      "stop": 57.495999999999995,
+      "r1": 58.164,
+      "r2": 58.498000000000005,
+      "relok": 100,
+      "iqe": 100,
+      "status": "ABERTA",
+      "checked_to": 1797637499999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "NVDABUSDT:15m:1797637499999:LONG",
+      "symbol": "NVDABUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797637499999,
+      "entry": 141.53,
+      "stop": 140.50275000000002,
+      "r1": 142.55724999999998,
+      "r2": 143.58449999999996,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797637499999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "SOXLBUSDT:15m:1797637499999:LONG",
+      "symbol": "SOXLBUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797637499999,
+      "entry": 45.3,
+      "stop": 44.753392857142856,
+      "r1": 45.84660714285714,
+      "r2": 46.39321428571428,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797637499999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "HYPEUSDT:15m:1797637499999:LONG",
+      "symbol": "HYPEUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797637499999,
+      "entry": 66.52,
+      "stop": 65.76828571428571,
+      "r1": 67.27171428571428,
+      "r2": 68.02342857142857,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797637499999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
