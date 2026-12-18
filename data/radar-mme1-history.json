@@ -4580,11 +4580,11 @@
       "r2": 87.72557142857144,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797583499999,
+      "status": "STOP",
+      "checked_to": 1797586199999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797586199999
     },
     {
       "id": "ENAUSDT:15m:1797583499999:SHORT",
@@ -4598,11 +4598,11 @@
       "r2": 0.11316642857142857,
       "relok": 97,
       "iqe": 97,
-      "status": "ABERTA",
-      "checked_to": 1797583499999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1797595199999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1797595199999
     }
   ]
 }
