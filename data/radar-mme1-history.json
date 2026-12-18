@@ -1391,6 +1391,22 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 98
+    },
+    {
+      "id": "WLDUSDT:15m:1797560999999:LONG",
+      "time": 1797560999999,
+      "symbol": "WLDUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
+    },
+    {
+      "id": "SNDKBUSDT:15m:1797560999999:SHORT",
+      "time": 1797560999999,
+      "symbol": "SNDKBUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
@@ -4412,11 +4428,11 @@
       "r2": 58.692285714285724,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797550199999,
+      "status": "STOP",
+      "checked_to": 1797551099999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797551099999
     },
     {
       "id": "BNBUSDT:15m:1797522299999:LONG",
@@ -4430,11 +4446,11 @@
       "r2": 452.0097857142856,
       "relok": 97,
       "iqe": 97,
-      "status": "ABERTA",
-      "checked_to": 1797550199999,
+      "status": "STOP",
+      "checked_to": 1797551099999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797551099999
     },
     {
       "id": "ADAUSDT:15m:1797522299999:LONG",
@@ -4448,11 +4464,11 @@
       "r2": 0.13280642857142858,
       "relok": 97,
       "iqe": 97,
-      "status": "ABERTA",
-      "checked_to": 1797550199999,
+      "status": "STOP",
+      "checked_to": 1797551099999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797551099999
     },
     {
       "id": "XRPUSDT:15m:1797537599999:LONG",
@@ -4484,11 +4500,11 @@
       "r2": 0.12123214285714286,
       "relok": 97,
       "iqe": 97,
-      "status": "ABERTA",
-      "checked_to": 1797550199999,
+      "status": "STOP",
+      "checked_to": 1797551099999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797551099999
     },
     {
       "id": "DOGEUSDT:15m:1797537599999:LONG",
@@ -4520,8 +4536,44 @@
       "r2": 43.079499999999996,
       "relok": 98,
       "iqe": 98,
+      "status": "STOP",
+      "checked_to": 1797551099999,
+      "hit1r": false,
+      "result_r": -1,
+      "exit_time": 1797551099999
+    },
+    {
+      "id": "WLDUSDT:15m:1797560999999:LONG",
+      "symbol": "WLDUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797560999999,
+      "entry": 0.2281,
+      "stop": 0.2251475,
+      "r1": 0.2310525,
+      "r2": 0.234005,
+      "relok": 98,
+      "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797550199999,
+      "checked_to": 1797560999999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "SNDKBUSDT:15m:1797560999999:SHORT",
+      "symbol": "SNDKBUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797560999999,
+      "entry": 90.4,
+      "stop": 91.73721428571429,
+      "r1": 89.06278571428572,
+      "r2": 87.72557142857144,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797560999999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
