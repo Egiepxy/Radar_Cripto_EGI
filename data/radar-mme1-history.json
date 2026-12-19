@@ -1463,6 +1463,14 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 99
+    },
+    {
+      "id": "ENAUSDT:15m:1797691499999:LONG",
+      "time": 1797691499999,
+      "symbol": "ENAUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 97
     }
   ],
   "trades": [
@@ -4683,7 +4691,7 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797668999999,
+      "checked_to": 1797691499999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
@@ -4718,11 +4726,11 @@
       "r2": 68.02342857142857,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797668999999,
+      "status": "STOP",
+      "checked_to": 1797684299999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797684299999
     },
     {
       "id": "ANTBUSDT:15m:1797648299999:LONG",
@@ -4736,11 +4744,11 @@
       "r2": 156.82571428571433,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797668999999,
+      "status": "STOP",
+      "checked_to": 1797690599999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797690599999
     },
     {
       "id": "BNBUSDT:15m:1797668999999:LONG",
@@ -4755,7 +4763,25 @@
       "relok": 99,
       "iqe": 99,
       "status": "ABERTA",
-      "checked_to": 1797668999999,
+      "checked_to": 1797691499999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "ENAUSDT:15m:1797691499999:LONG",
+      "symbol": "ENAUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797691499999,
+      "entry": 0.1244,
+      "stop": 0.1225682142857143,
+      "r1": 0.1262317857142857,
+      "r2": 0.1280635714285714,
+      "relok": 97,
+      "iqe": 97,
+      "status": "ABERTA",
+      "checked_to": 1797691499999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
