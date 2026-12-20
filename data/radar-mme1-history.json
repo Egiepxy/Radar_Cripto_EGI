@@ -1495,6 +1495,14 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 100
+    },
+    {
+      "id": "NEARUSDT:15m:1797727499999:LONG",
+      "time": 1797727499999,
+      "symbol": "NEARUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
     }
   ],
   "trades": [
@@ -4823,7 +4831,7 @@
       "relok": 100,
       "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1797717599999,
+      "checked_to": 1797727499999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
@@ -4841,7 +4849,7 @@
       "relok": 100,
       "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1797717599999,
+      "checked_to": 1797727499999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
@@ -4859,7 +4867,25 @@
       "relok": 100,
       "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1797717599999,
+      "checked_to": 1797727499999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "NEARUSDT:15m:1797727499999:LONG",
+      "symbol": "NEARUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1797727499999,
+      "entry": 2.44,
+      "stop": 2.4070071428571427,
+      "r1": 2.472992857142857,
+      "r2": 2.5059857142857145,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797727499999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
