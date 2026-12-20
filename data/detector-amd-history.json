@@ -6390,6 +6390,12 @@
         "observed_close": 1797652799999,
         "change_pct": 2.00903,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 2.59594,
+        "direction_favorable": false
       }
     }
   },
@@ -6415,6 +6421,12 @@
         "status": "MEDIDO",
         "observed_close": 1797652799999,
         "change_pct": 2.01556,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 0.88021,
         "direction_favorable": false
       }
     }
@@ -6442,6 +6454,12 @@
         "observed_close": 1797652799999,
         "change_pct": 2.01556,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 0.88021,
+        "direction_favorable": false
       }
     }
   },
@@ -6467,6 +6485,12 @@
         "status": "MEDIDO",
         "observed_close": 1797652799999,
         "change_pct": 2.7439,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 1.82927,
         "direction_favorable": false
       }
     }
@@ -6494,6 +6518,12 @@
         "observed_close": 1797652799999,
         "change_pct": 3.35907,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 4.63175,
+        "direction_favorable": false
       }
     }
   },
@@ -6519,6 +6549,12 @@
         "status": "MEDIDO",
         "observed_close": 1797652799999,
         "change_pct": 1.15512,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 1.40264,
         "direction_favorable": false
       }
     }
@@ -6546,6 +6582,12 @@
         "observed_close": 1797652799999,
         "change_pct": 0.85045,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 0.19705,
+        "direction_favorable": false
       }
     }
   },
@@ -6571,6 +6613,12 @@
         "status": "MEDIDO",
         "observed_close": 1797652799999,
         "change_pct": 2.33945,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 4.54128,
         "direction_favorable": false
       }
     }
@@ -6598,6 +6646,12 @@
         "observed_close": 1797652799999,
         "change_pct": 2.33945,
         "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 4.54128,
+        "direction_favorable": true
       }
     }
   },
@@ -6623,6 +6677,12 @@
         "status": "MEDIDO",
         "observed_close": 1797652799999,
         "change_pct": 2.94931,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 2.81106,
         "direction_favorable": false
       }
     }
@@ -6650,6 +6710,12 @@
         "observed_close": 1797652799999,
         "change_pct": 3.11495,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 3.33503,
+        "direction_favorable": false
       }
     }
   },
@@ -6675,6 +6741,12 @@
         "status": "MEDIDO",
         "observed_close": 1797652799999,
         "change_pct": 3.11495,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 3.33503,
         "direction_favorable": false
       }
     }
@@ -6702,6 +6774,12 @@
         "observed_close": 1797652799999,
         "change_pct": 1.06882,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 1.40772,
+        "direction_favorable": false
       }
     }
   },
@@ -6728,6 +6806,12 @@
         "observed_close": 1797652799999,
         "change_pct": 1.25601,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 0.27136,
+        "direction_favorable": false
       }
     }
   },
@@ -6753,6 +6837,12 @@
         "status": "MEDIDO",
         "observed_close": 1797652799999,
         "change_pct": 1.25601,
+        "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 0.27136,
         "direction_favorable": false
       }
     }
@@ -7658,6 +7748,12 @@
         "observed_close": 1797717599999,
         "change_pct": 0.76012,
         "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 1.90029,
+        "direction_favorable": false
       }
     }
   },
@@ -7672,6 +7768,19 @@
     "support": 3.955,
     "resistance": 4.514,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1797724799999,
+        "change_pct": 1.13157,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1797731999999,
+        "change_pct": -0.24406,
+        "direction_favorable": true
+      }
+    }
   }
 ]
