@@ -1559,6 +1559,22 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 98
+    },
+    {
+      "id": "SOLUSDT:15m:1797881399999:SHORT",
+      "time": 1797881399999,
+      "symbol": "SOLUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 100
+    },
+    {
+      "id": "SOXLBUSDT:15m:1797881399999:SHORT",
+      "time": 1797881399999,
+      "symbol": "SOXLBUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
@@ -5030,11 +5046,11 @@
       "r2": 642.2878571428571,
       "relok": 99,
       "iqe": 99,
-      "status": "ABERTA",
-      "checked_to": 1797846299999,
+      "status": "2R",
+      "checked_to": 1797857999999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": 2,
+      "exit_time": 1797857999999
     },
     {
       "id": "XRPUSDT:15m:1797809399999:SHORT",
@@ -5048,11 +5064,11 @@
       "r2": 0.7570507142857144,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797846299999,
+      "status": "2R",
+      "checked_to": 1797851699999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": 2,
+      "exit_time": 1797851699999
     },
     {
       "id": "DOGEUSDT:15m:1797809399999:SHORT",
@@ -5071,6 +5087,42 @@
       "hit1r": true,
       "result_r": 2,
       "exit_time": 1797815699999
+    },
+    {
+      "id": "SOLUSDT:15m:1797881399999:SHORT",
+      "symbol": "SOLUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797881399999,
+      "entry": 57.14,
+      "stop": 57.58739285714285,
+      "r1": 56.69260714285715,
+      "r2": 56.2452142857143,
+      "relok": 100,
+      "iqe": 100,
+      "status": "ABERTA",
+      "checked_to": 1797881399999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "SOXLBUSDT:15m:1797881399999:SHORT",
+      "symbol": "SOXLBUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1797881399999,
+      "entry": 42.46,
+      "stop": 42.83514285714286,
+      "r1": 42.08485714285714,
+      "r2": 41.70971428571428,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1797881399999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
