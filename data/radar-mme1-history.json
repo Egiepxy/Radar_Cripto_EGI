@@ -4887,7 +4887,7 @@
       "relok": 100,
       "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1797809399999,
+      "checked_to": 1797820199999,
       "hit1r": true,
       "result_r": null,
       "exit_time": null
@@ -5013,7 +5013,7 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797809399999,
+      "checked_to": 1797820199999,
       "hit1r": true,
       "result_r": null,
       "exit_time": null
@@ -5031,7 +5031,7 @@
       "relok": 99,
       "iqe": 99,
       "status": "ABERTA",
-      "checked_to": 1797809399999,
+      "checked_to": 1797820199999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
@@ -5049,7 +5049,7 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797809399999,
+      "checked_to": 1797820199999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
@@ -5066,11 +5066,11 @@
       "r2": 0.04795128571428571,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797809399999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1797815699999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1797815699999
     }
   ]
 }
