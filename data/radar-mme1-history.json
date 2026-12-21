@@ -4886,11 +4886,11 @@
       "r2": 45530.37242857143,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797820199999,
+      "status": "2R",
+      "checked_to": 1797821999999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": 2,
+      "exit_time": 1797821999999
     },
     {
       "id": "ETHUSDT:15m:1797705899999:SHORT",
@@ -5012,11 +5012,11 @@
       "r2": 68.89500000000001,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797820199999,
+      "status": "STOP",
+      "checked_to": 1797841799999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797841799999
     },
     {
       "id": "ZECUSDT:15m:1797809399999:SHORT",
@@ -5031,8 +5031,8 @@
       "relok": 99,
       "iqe": 99,
       "status": "ABERTA",
-      "checked_to": 1797820199999,
-      "hit1r": false,
+      "checked_to": 1797846299999,
+      "hit1r": true,
       "result_r": null,
       "exit_time": null
     },
@@ -5049,8 +5049,8 @@
       "relok": 98,
       "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1797820199999,
-      "hit1r": false,
+      "checked_to": 1797846299999,
+      "hit1r": true,
       "result_r": null,
       "exit_time": null
     },
