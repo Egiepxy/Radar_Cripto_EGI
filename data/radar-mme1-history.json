@@ -5160,11 +5160,11 @@
       "r2": 42971.73985714286,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797954299999,
+      "status": "STOP",
+      "checked_to": 1797971399999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797971399999
     },
     {
       "id": "BNBUSDT:15m:1797926399999:SHORT",
@@ -5178,11 +5178,11 @@
       "r2": 422.615,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797954299999,
+      "status": "STOP",
+      "checked_to": 1797971399999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797971399999
     },
     {
       "id": "ONDOUSDT:15m:1797954299999:SHORT",
@@ -5196,11 +5196,11 @@
       "r2": 0.1457621428571429,
       "relok": 97,
       "iqe": 97,
-      "status": "ABERTA",
-      "checked_to": 1797954299999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "STOP",
+      "checked_to": 1797970499999,
+      "hit1r": true,
+      "result_r": -1,
+      "exit_time": 1797970499999
     }
   ]
 }
