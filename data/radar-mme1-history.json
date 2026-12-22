@@ -5100,11 +5100,11 @@
       "r2": 56.2452142857143,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1797881399999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "STOP",
+      "checked_to": 1797890399999,
+      "hit1r": true,
+      "result_r": -1,
+      "exit_time": 1797890399999
     },
     {
       "id": "SOXLBUSDT:15m:1797881399999:SHORT",
@@ -5118,11 +5118,11 @@
       "r2": 41.70971428571428,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1797881399999,
+      "status": "STOP",
+      "checked_to": 1797886799999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1797886799999
     }
   ]
 }
