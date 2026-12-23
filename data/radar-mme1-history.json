@@ -1599,27 +1599,17 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 97
+    },
+    {
+      "id": "XRPUSDT:15m:1798039799999:SHORT",
+      "time": 1798039799999,
+      "symbol": "XRPUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
-    {
-      "id": "ETHUSDT:15m:1794188699999:SHORT",
-      "symbol": "ETHUSDT",
-      "tf": "15m",
-      "direction": "SHORT",
-      "signal_close": 1794188699999,
-      "entry": 2143.6,
-      "stop": 2170.807107142857,
-      "r1": 2116.3928928571427,
-      "r2": 2089.1857857142854,
-      "relok": 100,
-      "iqe": 100,
-      "status": "2R",
-      "checked_to": 1794208499999,
-      "hit1r": true,
-      "result_r": 2,
-      "exit_time": 1794208499999
-    },
     {
       "id": "XRPUSDT:15m:1794188699999:SHORT",
       "symbol": "XRPUSDT",
@@ -5201,6 +5191,24 @@
       "hit1r": true,
       "result_r": -1,
       "exit_time": 1797970499999
+    },
+    {
+      "id": "XRPUSDT:15m:1798039799999:SHORT",
+      "symbol": "XRPUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1798039799999,
+      "entry": 0.7581,
+      "stop": 0.7703742857142858,
+      "r1": 0.7458257142857142,
+      "r2": 0.7335514285714284,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1798039799999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
