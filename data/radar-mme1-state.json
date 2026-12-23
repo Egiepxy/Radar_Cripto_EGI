@@ -2,136 +2,136 @@
   "initialized": true,
   "status": {
     "BTCUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "ETHUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "ZECUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "SOLUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PREPARAR",
+      "close_time": 1797989399999
     },
     "XRPUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "ONEUSDT": {
       "state": "LONG",
       "close_time": 1795755599999
     },
     "BNBUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "NEARUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "XAUTUSDT": {
       "state": "LATERAL",
-      "close_time": 1797974099999
+      "close_time": 1797989399999
     },
     "UNIUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PREPARAR",
+      "close_time": 1797989399999
     },
     "PEPEUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PREPARAR_SHORT",
+      "close_time": 1797989399999
     },
     "HYPEUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "UUSDT": {
       "state": "LATERAL",
-      "close_time": 1797974099999
+      "close_time": 1797989399999
     },
     "ENAUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "DOGEUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "SUIUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "PUMPUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PREPARAR",
+      "close_time": 1797989399999
     },
     "RLUSDUSDT": {
       "state": "LATERAL",
-      "close_time": 1797974099999
+      "close_time": 1797989399999
     },
     "BMTUSDT": {
-      "state": "SHORT",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "TRXUSDT": {
       "state": "LONG",
-      "close_time": 1797974099999
+      "close_time": 1797989399999
     },
     "WLDUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "METUSDT": {
       "state": "PREPARAR_SHORT",
       "close_time": 1794176999999
     },
     "LINKUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PREPARAR",
+      "close_time": 1797989399999
     },
     "RWUSDUSDT": {
       "state": "LATERAL",
       "close_time": 1797954299999
     },
     "INJUSDT": {
-      "state": "RISCO",
-      "close_time": 1797846299999
+      "state": "PREPARAR",
+      "close_time": 1797989399999
     },
     "AAVEUSDT": {
-      "state": "SHORT",
-      "close_time": 1797926399999
+      "state": "PREPARAR",
+      "close_time": 1797989399999
     },
     "ACTUSDT": {
       "state": "SHORT",
       "close_time": 1794176999999
     },
     "LTCUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PREPARAR",
+      "close_time": 1797989399999
     },
     "BCHUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "ARBUSDT": {
       "state": "SHORT",
       "close_time": 1797846299999
     },
     "SOXLBUSDT": {
-      "state": "LONG",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "HOTUSDT": {
       "state": "ESTICADO",
       "close_time": 1794216599999
     },
     "ADAUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "QNTUSDT": {
       "state": "PULLBACK",
@@ -150,8 +150,8 @@
       "close_time": 1795246199999
     },
     "AVAXUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "MITOUSDT": {
       "state": "PULLBACK",
@@ -162,8 +162,8 @@
       "close_time": 1794148199999
     },
     "SNDKBUSDT": {
-      "state": "PREPARAR_LONG",
-      "close_time": 1797974099999
+      "state": "LONG",
+      "close_time": 1797989399999
     },
     "TRUMPUSDT": {
       "state": "SHORT",
@@ -182,20 +182,20 @@
       "close_time": 1797846299999
     },
     "TAOUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PREPARAR",
+      "close_time": 1797989399999
     },
     "FETUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PREPARAR_SHORT",
+      "close_time": 1797989399999
     },
     "RSRUSDT": {
       "state": "PREPARAR_LONG",
       "close_time": 1794254399999
     },
     "ONDOUSDT": {
-      "state": "PULLBACK",
-      "close_time": 1797974099999
+      "state": "PREPARAR_SHORT",
+      "close_time": 1797989399999
     },
     "AEROUSDT": {
       "state": "PREPARAR",
@@ -203,51 +203,51 @@
     },
     "XPLUSDT": {
       "state": "PULLBACK",
-      "close_time": 1797691499999
+      "close_time": 1797989399999
     },
     "PAXGUSDT": {
       "state": "LATERAL",
       "close_time": 1797974099999
     },
     "NVDABUSDT": {
-      "state": "LATERAL",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "MUBUSDT": {
-      "state": "LONG",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "ASTERUSDT": {
       "state": "LATERAL",
       "close_time": 1797846299999
     },
     "CRCLBUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "MSTRBUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "KORUBUSDT": {
       "state": "RISCO",
       "close_time": 1797389999999
     },
     "SPCXBUSDT": {
-      "state": "LONG",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "XUSDUSDT": {
       "state": "LATERAL",
       "close_time": 1797974099999
     },
     "INTCBUSDT": {
-      "state": "LONG",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "GOOGLBUSDT": {
       "state": "LONG",
-      "close_time": 1797974099999
+      "close_time": 1797989399999
     },
     "SKHYBUSDT": {
       "state": "PREPARAR",
@@ -262,8 +262,8 @@
       "close_time": 1797764399999
     },
     "INITUSDT": {
-      "state": "RISCO",
-      "close_time": 1797974099999
+      "state": "LONG",
+      "close_time": 1797989399999
     },
     "ZROUSDT": {
       "state": "ESTICADO",
@@ -282,8 +282,8 @@
       "close_time": 1797820199999
     },
     "SOXSBUSDT": {
-      "state": "SHORT",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "OPGUSDT": {
       "state": "PULLBACK",
@@ -390,8 +390,8 @@
       "close_time": 1796001299999
     },
     "STRKUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     },
     "SKYUSDT": {
       "state": "PREPARAR",
@@ -406,8 +406,8 @@
       "close_time": 1796696999999
     },
     "ANTBUSDT": {
-      "state": "PULLBACK",
-      "close_time": 1797974099999
+      "state": "RISCO",
+      "close_time": 1797989399999
     },
     "MEGAUSDT": {
       "state": "PULLBACK",
@@ -542,12 +542,12 @@
       "close_time": 1796127299999
     },
     "MEMEUSDT": {
-      "state": "LONG",
-      "close_time": 1797974099999
+      "state": "PREPARAR_SHORT",
+      "close_time": 1797989399999
     },
     "ALGOUSDT": {
-      "state": "PULLBACK",
-      "close_time": 1797974099999
+      "state": "LONG",
+      "close_time": 1797989399999
     },
     "MONUSDT": {
       "state": "LONG",
@@ -710,16 +710,16 @@
       "close_time": 1797319799999
     },
     "MIRAUSDT": {
-      "state": "RISCO",
-      "close_time": 1797974099999
+      "state": "ESTICADO",
+      "close_time": 1797989399999
     },
     "FRAXUSDT": {
       "state": "SHORT",
       "close_time": 1797926399999
     },
     "BANKUSDT": {
-      "state": "RISCO",
-      "close_time": 1797974099999
+      "state": "SHORT",
+      "close_time": 1797989399999
     },
     "VTHOUSDT": {
       "state": "PULLBACK",
@@ -774,19 +774,19 @@
       "close_time": 1797881399999
     },
     "HOMEUSDT": {
-      "state": "ESTICADO",
-      "close_time": 1797974099999
+      "state": "RISCO",
+      "close_time": 1797989399999
     },
     "GTCUSDT": {
       "state": "LONG",
       "close_time": 1797974099999
+    },
+    "TOWNSUSDT": {
+      "state": "PULLBACK",
+      "close_time": 1797989399999
     }
   },
   "pending": [
-    "🟡 RadarMME1 PREPARAR SHORT • LINKUSDT 15m | Score 84 | Candle fechado. Esperar pullback + confirmação. NÃO É ENTRADA.",
-    "🟡 RadarMME1 PREPARAR SHORT • TAOUSDT 15m | Score 87 | Candle fechado. Esperar pullback + confirmação. NÃO É ENTRADA.",
-    "🟡 RadarMME1 PREPARAR LONG • ANTBUSDT 15m | Score 79 | Candle fechado. Esperar pullback + confirmação. NÃO É ENTRADA.",
-    "🟡 RadarMME1 PREPARAR SHORT • MSTRBUSDT 15m | Score 92 | Candle fechado. Esperar pullback + confirmação. NÃO É ENTRADA.",
     "✅ 2R (estudo) • BTCUSDT SHORT 15m | alvo 45530.37242857143",
     "⛔ STOP (estudo) • HYPEUSDT LONG 15m | entrada 66.93 | stop 65.9475",
     "🎯 1R (estudo) • ZECUSDT SHORT 15m | alvo 651.8939285714285",
@@ -822,7 +822,11 @@
     "⛔ STOP (estudo) • BTCUSDT SHORT 15m | entrada 44956.43 | stop 45948.77507142857",
     "⛔ STOP (estudo) • BNBUSDT SHORT 15m | entrada 439.6 | stop 448.09250000000003",
     "🎯 1R (estudo) • ONDOUSDT SHORT 15m | alvo 0.14893107142857145",
-    "⛔ STOP (estudo) • ONDOUSDT SHORT 15m | entrada 0.1521 | stop 0.15526892857142857"
+    "⛔ STOP (estudo) • ONDOUSDT SHORT 15m | entrada 0.1521 | stop 0.15526892857142857",
+    "🟡 RadarMME1 PREPARAR SHORT • PEPEUSDT 15m | Score 87 | Candle fechado. Esperar pullback + confirmação. NÃO É ENTRADA.",
+    "🟡 RadarMME1 PREPARAR SHORT • ONDOUSDT 15m | Score 72 | Candle fechado. Esperar pullback + confirmação. NÃO É ENTRADA.",
+    "🟡 RadarMME1 PREPARAR SHORT • MEMEUSDT 15m | Score 87 | Candle fechado. Esperar pullback + confirmação. NÃO É ENTRADA.",
+    "🟡 RadarMME1 PREPARAR SHORT • FETUSDT 15m | Score 74 | Candle fechado. Esperar pullback + confirmação. NÃO É ENTRADA."
   ],
   "trades": [
     {
@@ -6029,5 +6033,5 @@
     }
   ],
   "stop_streak": 5,
-  "last_checked": "2026-12-22T21:24:48.576Z"
+  "last_checked": "2026-12-23T01:43:10.639Z"
 }
