@@ -1607,27 +1607,17 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 98
+    },
+    {
+      "id": "SOLUSDT:15m:1798058699999:LONG",
+      "time": 1798058699999,
+      "symbol": "SOLUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 100
     }
   ],
   "trades": [
-    {
-      "id": "XRPUSDT:15m:1794188699999:SHORT",
-      "symbol": "XRPUSDT",
-      "tf": "15m",
-      "direction": "SHORT",
-      "signal_close": 1794188699999,
-      "entry": 1.1168,
-      "stop": 1.1279514285714287,
-      "r1": 1.1056485714285713,
-      "r2": 1.0944971428571426,
-      "relok": 100,
-      "iqe": 100,
-      "status": "2R",
-      "checked_to": 1794203999999,
-      "hit1r": true,
-      "result_r": 2,
-      "exit_time": 1794203999999
-    },
     {
       "id": "NEARUSDT:15m:1794254399999:LONG",
       "symbol": "NEARUSDT",
@@ -5204,8 +5194,26 @@
       "r2": 0.7335514285714284,
       "relok": 98,
       "iqe": 98,
+      "status": "STOP",
+      "checked_to": 1798050599999,
+      "hit1r": false,
+      "result_r": -1,
+      "exit_time": 1798050599999
+    },
+    {
+      "id": "SOLUSDT:15m:1798058699999:LONG",
+      "symbol": "SOLUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1798058699999,
+      "entry": 59.53,
+      "stop": 59.195750000000004,
+      "r1": 59.86425,
+      "r2": 60.198499999999996,
+      "relok": 100,
+      "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1798039799999,
+      "checked_to": 1798058699999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
