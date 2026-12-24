@@ -1631,27 +1631,17 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 99
+    },
+    {
+      "id": "HYPEUSDT:15m:1798144199999:SHORT",
+      "time": 1798144199999,
+      "symbol": "HYPEUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
-    {
-      "id": "NVDABUSDT:15m:1794278699999:LONG",
-      "symbol": "NVDABUSDT",
-      "tf": "15m",
-      "direction": "LONG",
-      "signal_close": 1794278699999,
-      "entry": 181.48,
-      "stop": 179.86310714285713,
-      "r1": 183.09689285714285,
-      "r2": 184.7137857142857,
-      "relok": 99,
-      "iqe": 99,
-      "status": "STOP",
-      "checked_to": 1794282299999,
-      "hit1r": false,
-      "result_r": -1,
-      "exit_time": 1794282299999
-    },
     {
       "id": "SNDKBUSDT:15m:1794278699999:SHORT",
       "symbol": "SNDKBUSDT",
@@ -5233,6 +5223,24 @@
       "hit1r": true,
       "result_r": 2,
       "exit_time": 1798124399999
+    },
+    {
+      "id": "HYPEUSDT:15m:1798144199999:SHORT",
+      "symbol": "HYPEUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1798144199999,
+      "entry": 68.59,
+      "stop": 70.05332142857142,
+      "r1": 67.12667857142858,
+      "r2": 65.66335714285717,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1798144199999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
