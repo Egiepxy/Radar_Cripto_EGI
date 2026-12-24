@@ -5212,11 +5212,11 @@
       "r2": 60.198499999999996,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1798058699999,
+      "status": "STOP",
+      "checked_to": 1798060499999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1798060499999
     }
   ]
 }
