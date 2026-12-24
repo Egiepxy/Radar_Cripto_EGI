@@ -5210,11 +5210,11 @@
       "r2": 60.734071428571426,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1798097399999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1798118099999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1798118099999
     },
     {
       "id": "XRPUSDT:15m:1798097399999:LONG",
@@ -5228,11 +5228,11 @@
       "r2": 0.8044557142857144,
       "relok": 99,
       "iqe": 99,
-      "status": "ABERTA",
-      "checked_to": 1798097399999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1798124399999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1798124399999
     }
   ]
 }
