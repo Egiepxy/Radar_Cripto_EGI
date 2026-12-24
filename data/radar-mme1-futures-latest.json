@@ -1,13 +1,649 @@
 {
   "app": "RadarMME1 Multimercados LAB V1.1",
-  "generated_at_utc": "2026-12-24T14:26:13.466Z",
-  "status": "FONTE_INDISPONIVEL",
-  "source": "Binance USD-M Futures",
-  "errors": [
+  "generated_at_utc": "2026-12-24T20:11:37.694Z",
+  "source": "Binance USD-M Futures /fapi/v1",
+  "status": "OK",
+  "tf": "15m",
+  "contexts": [
+    "1h",
+    "2h",
+    "4h"
+  ],
+  "topic": "RadarMME1_11",
+  "expected_assets": 8,
+  "analyzed_assets": 8,
+  "watchlist": [
     {
-      "error": "/fapi/v1/ticker/24hr: Resposta vazia HTTP 202 de https://fapi1.binance.com/fapi/v1/ticker/24hr"
+      "symbol": "MUUSDT",
+      "name": "Micron",
+      "group": "ACOES"
+    },
+    {
+      "symbol": "SNDKUSDT",
+      "name": "Sandisk",
+      "group": "ACOES"
+    },
+    {
+      "symbol": "SPCXUSDT",
+      "name": "SpaceX",
+      "group": "ACOES"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "name": "Nvidia",
+      "group": "ACOES"
+    },
+    {
+      "symbol": "TSLAUSDT",
+      "name": "Tesla",
+      "group": "ACOES"
+    },
+    {
+      "symbol": "BZUSDT",
+      "name": "Petróleo Brent",
+      "group": "COMMODITIES"
+    },
+    {
+      "symbol": "XAUUSDT",
+      "name": "Ouro",
+      "group": "COMMODITIES"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "name": "Bitcoin (referência)",
+      "group": "REFERENCIA"
     }
   ],
-  "readings": [],
-  "last_good_utc": "2026-11-24T05:35:49.376Z"
+  "readings": [
+    {
+      "symbol": "MUUSDT",
+      "name": "Micron",
+      "group": "ACOES",
+      "source": "Binance Futures USD-M",
+      "state": "SHORT",
+      "label": "🔴 SHORT confirmado",
+      "price": 757.6,
+      "close_time": 1798142399999,
+      "quality": 100,
+      "iqe": 100,
+      "relok": 100,
+      "relok_status": "APROVADO",
+      "relok_reasons": [],
+      "stop": 773.0519285714286,
+      "r1": 742.1480714285715,
+      "r2": 726.696142857143,
+      "stop_valid": true,
+      "fast": 760.1236598737573,
+      "slow": 763.9518904242282,
+      "vol_ratio": 0.28432342655216863,
+      "sep": 0.5011088523316553,
+      "slope9": -0.2789097144512406,
+      "slope21": -0.2605889798270784,
+      "cross_recent": false,
+      "obs": "Pullback + rejeição vendedora + MME9/MME21 inclinadas para baixo",
+      "freshness": "ATUAL",
+      "risk_ok": true,
+      "risk_issues": [],
+      "book_ok": true,
+      "eligible": true,
+      "context": {
+        "1h": {
+          "state": "PREPARAR",
+          "price": 757.6,
+          "quality": 87,
+          "relok": 57,
+          "close_time": 1798142399999
+        },
+        "2h": {
+          "state": "SHORT",
+          "price": 757.6,
+          "quality": 92,
+          "relok": 70,
+          "close_time": 1798142399999
+        },
+        "4h": {
+          "state": "SHORT",
+          "price": 757.6,
+          "quality": 87,
+          "relok": 51,
+          "close_time": 1798142399999
+        }
+      },
+      "correlation_btc_1h": {
+        "rho": 0.3036381031006402,
+        "pairs": 98
+      }
+    },
+    {
+      "symbol": "SNDKUSDT",
+      "name": "Sandisk",
+      "group": "ACOES",
+      "source": "Binance Futures USD-M",
+      "state": "SHORT",
+      "label": "🔴 SHORT confirmado",
+      "price": 87.26,
+      "close_time": 1798142399999,
+      "quality": 100,
+      "iqe": 100,
+      "relok": 100,
+      "relok_status": "APROVADO",
+      "relok_reasons": [],
+      "stop": 87.75382142857144,
+      "r1": 86.76617857142857,
+      "r2": 86.27235714285713,
+      "stop_valid": true,
+      "fast": 87.55211356256103,
+      "slow": 87.86277155415256,
+      "vol_ratio": 0.10191381649908281,
+      "sep": 0.3535718098763343,
+      "slope9": -0.25453646177486816,
+      "slope21": -0.20163198754190675,
+      "cross_recent": false,
+      "obs": "Pullback + rejeição vendedora + MME9/MME21 inclinadas para baixo",
+      "freshness": "ATUAL",
+      "risk_ok": true,
+      "risk_issues": [],
+      "book_ok": true,
+      "eligible": true,
+      "context": {
+        "1h": {
+          "state": "PULLBACK",
+          "price": 87.26,
+          "quality": 52,
+          "relok": 69,
+          "close_time": 1798142399999
+        },
+        "2h": {
+          "state": "PREPARAR",
+          "price": 87.26,
+          "quality": 87,
+          "relok": 59,
+          "close_time": 1798142399999
+        },
+        "4h": {
+          "state": "RISCO",
+          "price": 87.26,
+          "quality": 65,
+          "relok": 34,
+          "close_time": 1798142399999
+        }
+      },
+      "correlation_btc_1h": {
+        "rho": 0.27383002234801795,
+        "pairs": 98
+      }
+    },
+    {
+      "symbol": "SPCXUSDT",
+      "name": "SpaceX",
+      "group": "ACOES",
+      "source": "Binance Futures USD-M",
+      "state": "SHORT",
+      "label": "🔴 SHORT confirmado",
+      "price": 154.9,
+      "close_time": 1798142399999,
+      "quality": 100,
+      "iqe": 96,
+      "relok": 82,
+      "relok_status": "DESCARTAR",
+      "relok_reasons": [
+        "Stop 0.27% < 0,35%"
+      ],
+      "stop": 155.31610714285713,
+      "r1": 154.48389285714288,
+      "r2": 154.06778571428575,
+      "stop_valid": true,
+      "fast": 155.17551475870022,
+      "slow": 155.58543050728116,
+      "vol_ratio": 0.0636823681353696,
+      "sep": 0.26346666731224516,
+      "slope9": -0.14806415118068442,
+      "slope21": -0.13689298238786665,
+      "cross_recent": false,
+      "obs": "Pullback + rejeição vendedora + MME9/MME21 inclinadas para baixo",
+      "freshness": "ATUAL",
+      "risk_ok": false,
+      "risk_issues": [
+        "Distância ao stop inferior a 0,35%.",
+        "Custos estimados (0.260%) consomem pelo menos metade de 1R bruto."
+      ],
+      "book_ok": true,
+      "eligible": false,
+      "context": {
+        "1h": {
+          "state": "PREPARAR",
+          "price": 154.9,
+          "quality": 72,
+          "relok": 55,
+          "close_time": 1798142399999
+        },
+        "2h": {
+          "state": "RISCO",
+          "price": 154.9,
+          "quality": 72,
+          "relok": 42,
+          "close_time": 1798142399999
+        },
+        "4h": {
+          "state": "PULLBACK",
+          "price": 154.9,
+          "quality": 90,
+          "relok": 57,
+          "close_time": 1798142399999
+        }
+      },
+      "correlation_btc_1h": {
+        "rho": 0.151429015287466,
+        "pairs": 98
+      }
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "name": "Nvidia",
+      "group": "ACOES",
+      "source": "Binance Futures USD-M",
+      "state": "PREPARAR",
+      "label": "🟡 Preparar SHORT",
+      "price": 140.54,
+      "close_time": 1798142399999,
+      "quality": 84,
+      "iqe": 69,
+      "relok": 59,
+      "relok_status": "AGUARDAR",
+      "relok_reasons": [
+        "Separação 0.229% < 0,25%"
+      ],
+      "stop": 143.88675,
+      "r1": 137.19324999999998,
+      "r2": 133.84649999999996,
+      "stop_valid": true,
+      "fast": 141.11534247442412,
+      "slow": 141.43984589609428,
+      "vol_ratio": 0.17466447952871392,
+      "sep": 0.2294285741152092,
+      "slope9": -0.2894353612493712,
+      "slope21": -0.17168526125154968,
+      "cross_recent": true,
+      "obs": "Cruzamento recente; aguardar pullback + rejeição + inclinações negativas",
+      "freshness": "ATUAL",
+      "risk_ok": false,
+      "risk_issues": [
+        "Sem sinal direcional confirmado."
+      ],
+      "book_ok": true,
+      "eligible": false,
+      "context": {
+        "1h": {
+          "state": "PULLBACK",
+          "price": 140.54,
+          "quality": 62,
+          "relok": 69,
+          "close_time": 1798142399999
+        },
+        "2h": {
+          "state": "LONG",
+          "price": 140.54,
+          "quality": 100,
+          "relok": 100,
+          "close_time": 1798142399999
+        },
+        "4h": {
+          "state": "PREPARAR",
+          "price": 140.54,
+          "quality": 95,
+          "relok": 57,
+          "close_time": 1798142399999
+        }
+      },
+      "correlation_btc_1h": {
+        "rho": 0.31093028128574374,
+        "pairs": 98
+      }
+    },
+    {
+      "symbol": "TSLAUSDT",
+      "name": "Tesla",
+      "group": "ACOES",
+      "source": "Binance Futures USD-M",
+      "state": "SHORT",
+      "label": "🔴 SHORT confirmado",
+      "price": 392.51,
+      "close_time": 1798142399999,
+      "quality": 92,
+      "iqe": 96,
+      "relok": 86,
+      "relok_status": "AGUARDAR",
+      "relok_reasons": [
+        "Separação 0.237% < 0,25%"
+      ],
+      "stop": 395.8600714285714,
+      "r1": 389.15992857142857,
+      "r2": 385.80985714285714,
+      "stop_valid": true,
+      "fast": 393.28351525986636,
+      "slow": 394.2160865465792,
+      "vol_ratio": 0.1436228655034199,
+      "sep": 0.23656347839135375,
+      "slope9": -0.1340443004169085,
+      "slope21": -0.1224260203797189,
+      "cross_recent": false,
+      "obs": "Pullback + rejeição vendedora + MME9/MME21 inclinadas para baixo",
+      "freshness": "ATUAL",
+      "risk_ok": true,
+      "risk_issues": [],
+      "book_ok": true,
+      "eligible": false,
+      "context": {
+        "1h": {
+          "state": "PREPARAR",
+          "price": 392.51,
+          "quality": 72,
+          "relok": 55,
+          "close_time": 1798142399999
+        },
+        "2h": {
+          "state": "PULLBACK",
+          "price": 392.51,
+          "quality": 44,
+          "relok": 55,
+          "close_time": 1798142399999
+        },
+        "4h": {
+          "state": "LONG",
+          "price": 392.51,
+          "quality": 92,
+          "relok": 86,
+          "close_time": 1798142399999
+        }
+      },
+      "correlation_btc_1h": {
+        "rho": 0.11096618808234895,
+        "pairs": 98
+      }
+    },
+    {
+      "symbol": "BZUSDT",
+      "name": "Petróleo Brent",
+      "group": "COMMODITIES",
+      "source": "Binance Futures USD-M",
+      "state": "LATERAL",
+      "label": "⚪ Lateral",
+      "price": 87.91,
+      "close_time": 1798142399999,
+      "quality": 45,
+      "iqe": 39,
+      "relok": 25,
+      "relok_status": "DESCARTAR",
+      "relok_reasons": [
+        "Separação 0.031% < 0,25%"
+      ],
+      "stop": 88.37107142857143,
+      "r1": 87.44892857142857,
+      "r2": 86.98785714285714,
+      "stop_valid": true,
+      "fast": 87.98947532822314,
+      "slow": 88.01713888755998,
+      "vol_ratio": 0.0480782110091937,
+      "sep": 0.03142974162359851,
+      "slope9": -0.059772452114331895,
+      "slope21": -0.030624393017766448,
+      "cross_recent": true,
+      "obs": "MMEs próximas/sem direção clara",
+      "freshness": "ATUAL",
+      "risk_ok": false,
+      "risk_issues": [
+        "Sem sinal direcional confirmado."
+      ],
+      "book_ok": true,
+      "eligible": false,
+      "context": {
+        "1h": {
+          "state": "SHORT",
+          "price": 87.91,
+          "quality": 92,
+          "relok": 88,
+          "close_time": 1798142399999
+        },
+        "2h": {
+          "state": "SHORT",
+          "price": 87.91,
+          "quality": 100,
+          "relok": 100,
+          "close_time": 1798142399999
+        },
+        "4h": {
+          "state": "PREPARAR",
+          "price": 87.91,
+          "quality": 84,
+          "relok": 47,
+          "close_time": 1798142399999
+        }
+      },
+      "correlation_btc_1h": {
+        "rho": 0.047711470351295714,
+        "pairs": 98
+      }
+    },
+    {
+      "symbol": "XAUUSDT",
+      "name": "Ouro",
+      "group": "COMMODITIES",
+      "source": "Binance Futures USD-M",
+      "state": "LATERAL",
+      "label": "⚪ Lateral",
+      "price": 3641.27,
+      "close_time": 1798142399999,
+      "quality": 15,
+      "iqe": 39,
+      "relok": 7,
+      "relok_status": "DESCARTAR",
+      "relok_reasons": [
+        "Stop 0.13% < 0,35%",
+        "Separação 0.021% < 0,25%"
+      ],
+      "stop": 3646.05975,
+      "r1": 3636.48025,
+      "r2": 3631.6905,
+      "stop_valid": true,
+      "fast": 3641.080237933619,
+      "slow": 3641.838045498557,
+      "vol_ratio": 0.07139820087170728,
+      "sep": 0.020808381797063312,
+      "slope9": 0.008469823994702154,
+      "slope21": -0.003811750184928432,
+      "cross_recent": false,
+      "obs": "MMEs próximas/sem direção clara",
+      "freshness": "ATUAL",
+      "risk_ok": false,
+      "risk_issues": [
+        "Sem sinal direcional confirmado.",
+        "Distância ao stop inferior a 0,35%.",
+        "Custos estimados (0.260%) consomem pelo menos metade de 1R bruto."
+      ],
+      "book_ok": true,
+      "eligible": false,
+      "context": {
+        "1h": {
+          "state": "LATERAL",
+          "price": 3641.27,
+          "quality": 5,
+          "relok": 11,
+          "close_time": 1798142399999
+        },
+        "2h": {
+          "state": "RISCO",
+          "price": 3641.27,
+          "quality": 67,
+          "relok": 44,
+          "close_time": 1798142399999
+        },
+        "4h": {
+          "state": "PREPARAR",
+          "price": 3641.27,
+          "quality": 75,
+          "relok": 55,
+          "close_time": 1798142399999
+        }
+      },
+      "correlation_btc_1h": {
+        "rho": 0.21203146948083612,
+        "pairs": 98
+      }
+    },
+    {
+      "symbol": "BTCUSDT",
+      "name": "Bitcoin (referência)",
+      "group": "REFERENCIA",
+      "source": "Binance Futures USD-M",
+      "state": "PREPARAR",
+      "label": "🟡 Preparar SHORT",
+      "price": 48333.8,
+      "close_time": 1798142399999,
+      "quality": 72,
+      "iqe": 69,
+      "relok": 57,
+      "relok_status": "AGUARDAR",
+      "relok_reasons": [
+        "Stop 3.44% > 3,00%"
+      ],
+      "stop": 49995.24285714285,
+      "r1": 46672.35714285715,
+      "r2": 45010.9142857143,
+      "stop_valid": true,
+      "fast": 48675.3248042671,
+      "slow": 48881.453080167776,
+      "vol_ratio": 0.2291999998350164,
+      "sep": 0.42169015631065504,
+      "slope9": -0.619180391157791,
+      "slope21": -0.3515666104040784,
+      "cross_recent": true,
+      "obs": "Cruzamento recente; aguardar pullback + rejeição + inclinações negativas",
+      "freshness": "ATUAL",
+      "risk_ok": false,
+      "risk_issues": [
+        "Sem sinal direcional confirmado."
+      ],
+      "book_ok": true,
+      "eligible": false,
+      "context": {
+        "1h": {
+          "state": "PULLBACK",
+          "price": 48333.8,
+          "quality": 82,
+          "relok": 57,
+          "close_time": 1798142399999
+        },
+        "2h": {
+          "state": "LONG",
+          "price": 48333.8,
+          "quality": 100,
+          "relok": 54,
+          "close_time": 1798142399999
+        },
+        "4h": {
+          "state": "PULLBACK",
+          "price": 48333.8,
+          "quality": 72,
+          "relok": 47,
+          "close_time": 1798142399999
+        }
+      },
+      "correlation_btc_1h": {
+        "rho": 1,
+        "pairs": 98
+      }
+    }
+  ],
+  "btc": {
+    "symbol": "BTCUSDT",
+    "name": "Bitcoin (referência)",
+    "group": "REFERENCIA",
+    "source": "Binance Futures USD-M",
+    "state": "PREPARAR",
+    "label": "🟡 Preparar SHORT",
+    "price": 48333.8,
+    "close_time": 1798142399999,
+    "quality": 72,
+    "iqe": 69,
+    "relok": 57,
+    "relok_status": "AGUARDAR",
+    "relok_reasons": [
+      "Stop 3.44% > 3,00%"
+    ],
+    "stop": 49995.24285714285,
+    "r1": 46672.35714285715,
+    "r2": 45010.9142857143,
+    "stop_valid": true,
+    "fast": 48675.3248042671,
+    "slow": 48881.453080167776,
+    "vol_ratio": 0.2291999998350164,
+    "sep": 0.42169015631065504,
+    "slope9": -0.619180391157791,
+    "slope21": -0.3515666104040784,
+    "cross_recent": true,
+    "obs": "Cruzamento recente; aguardar pullback + rejeição + inclinações negativas",
+    "freshness": "ATUAL",
+    "risk_ok": false,
+    "risk_issues": [
+      "Sem sinal direcional confirmado."
+    ],
+    "book_ok": true,
+    "eligible": false,
+    "context": {
+      "1h": {
+        "state": "PULLBACK",
+        "price": 48333.8,
+        "quality": 82,
+        "relok": 57,
+        "close_time": 1798142399999
+      },
+      "2h": {
+        "state": "LONG",
+        "price": 48333.8,
+        "quality": 100,
+        "relok": 54,
+        "close_time": 1798142399999
+      },
+      "4h": {
+        "state": "PULLBACK",
+        "price": 48333.8,
+        "quality": 72,
+        "relok": 47,
+        "close_time": 1798142399999
+      }
+    },
+    "correlation_btc_1h": {
+      "rho": 1,
+      "pairs": 98
+    }
+  },
+  "stock_basket_1h": {
+    "total": 5,
+    "long": 0,
+    "short": 0,
+    "note": "Quantidade de estados LONG/SHORT em 1h; não é o índice Nasdaq."
+  },
+  "candidates": 2,
+  "prepared": 2,
+  "open_studies": 1,
+  "trades": [
+    {
+      "id": "MUUSDT:15m:1798142399999:SHORT",
+      "symbol": "MUUSDT",
+      "direction": "SHORT",
+      "entry": 757.6,
+      "stop": 773.0519285714286,
+      "r1": 742.1480714285715,
+      "r2": 726.696142857143,
+      "signal_close": 1798142399999,
+      "checked_to": 1798142399999,
+      "status": "ABERTA",
+      "hit1r": false,
+      "result_r": null,
+      "opened_at": "2026-12-24T20:11:37.694Z"
+    }
+  ],
+  "errors": [],
+  "notes": [],
+  "warning": "Contratos derivados. Correlação histórica não é previsão. Sinais simulados, sem ordens ou garantia de ganho."
 }

@@ -2,40 +2,64 @@
   "initialized": true,
   "status": {
     "MUUSDT": {
-      "state": "LATERAL",
-      "close_time": 1795498199999
+      "state": "SINAL_SHORT",
+      "close_time": 1798142399999
     },
     "SNDKUSDT": {
       "state": "SINAL_SHORT",
-      "close_time": 1795498199999
+      "close_time": 1798142399999
     },
     "SPCXUSDT": {
-      "state": "LATERAL",
-      "close_time": 1795498199999
+      "state": "SHORT",
+      "close_time": 1798142399999
     },
     "NVDAUSDT": {
-      "state": "SINAL_SHORT",
-      "close_time": 1795498199999
+      "state": "PREPARAR_SHORT",
+      "close_time": 1798142399999
     },
     "TSLAUSDT": {
-      "state": "LATERAL",
-      "close_time": 1795498199999
+      "state": "SHORT",
+      "close_time": 1798142399999
     },
     "BZUSDT": {
-      "state": "SHORT",
-      "close_time": 1795498199999
+      "state": "LATERAL",
+      "close_time": 1798142399999
     },
     "XAUUSDT": {
-      "state": "SHORT",
-      "close_time": 1795498199999
+      "state": "LATERAL",
+      "close_time": 1798142399999
     },
     "BTCUSDT": {
-      "state": "RISCO",
-      "close_time": 1795498199999
+      "state": "PREPARAR_SHORT",
+      "close_time": 1798142399999
     }
   },
   "pending": [],
-  "trades": [],
-  "events": [],
-  "last_checked": "2026-11-24T05:35:49.376Z"
+  "trades": [
+    {
+      "id": "MUUSDT:15m:1798142399999:SHORT",
+      "symbol": "MUUSDT",
+      "direction": "SHORT",
+      "entry": 757.6,
+      "stop": 773.0519285714286,
+      "r1": 742.1480714285715,
+      "r2": 726.696142857143,
+      "signal_close": 1798142399999,
+      "checked_to": 1798142399999,
+      "status": "ABERTA",
+      "hit1r": false,
+      "result_r": null,
+      "opened_at": "2026-12-24T20:11:37.694Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "MUUSDT:15m:1798142399999:SHORT",
+      "symbol": "MUUSDT",
+      "at": "2026-12-24T20:11:37.694Z",
+      "direction": "SHORT",
+      "kind": "SINAL"
+    }
+  ],
+  "last_checked": "2026-12-24T20:11:37.694Z"
 }
