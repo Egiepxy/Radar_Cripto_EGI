@@ -1,133 +1,5 @@
 [
   {
-    "id": "BTCUSDT:2h:1797508799999:SWEEP_HIGH",
-    "symbol": "BTCUSDT",
-    "timeframe": "2h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1797508799999,
-    "reference_price": 45763.13,
-    "volume_relative": 1.1864955945127813,
-    "support": 42507.0,
-    "resistance": 45864.08,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797515999999,
-        "change_pct": -0.43419,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797523199999,
-        "change_pct": -0.49544,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1797595199999,
-        "change_pct": -2.68428,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
-    "id": "ETHUSDT:2h:1797508799999:BREAK_UP",
-    "symbol": "ETHUSDT",
-    "timeframe": "2h",
-    "phase": "BREAK_UP",
-    "close_time": 1797508799999,
-    "reference_price": 1434.62,
-    "volume_relative": 1.7079706469826281,
-    "support": 1304.55,
-    "resistance": 1422.93,
-    "hypothesis": "ALTA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797515999999,
-        "change_pct": 0.89153,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797523199999,
-        "change_pct": 2.24589,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1797595199999,
-        "change_pct": 0.39592,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
-    "id": "XRPUSDT:2h:1797508799999:BREAK_UP",
-    "symbol": "XRPUSDT",
-    "timeframe": "2h",
-    "phase": "BREAK_UP",
-    "close_time": 1797508799999,
-    "reference_price": 0.7678,
-    "volume_relative": 1.3819483671498005,
-    "support": 0.7152,
-    "resistance": 0.7609,
-    "hypothesis": "ALTA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797515999999,
-        "change_pct": -0.61214,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797523199999,
-        "change_pct": 0.13024,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1797595199999,
-        "change_pct": -0.97682,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "LINKUSDT:2h:1797508799999:SWEEP_HIGH",
-    "symbol": "LINKUSDT",
-    "timeframe": "2h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1797508799999,
-    "reference_price": 7.453,
-    "volume_relative": 0.8525831602119746,
-    "support": 6.71,
-    "resistance": 7.463,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797515999999,
-        "change_pct": 0.48303,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797523199999,
-        "change_pct": 1.04656,
-        "direction_favorable": false
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1797595199999,
-        "change_pct": 1.63692,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
     "id": "ADAUSDT:2h:1797508799999:BREAK_UP",
     "symbol": "ADAUSDT",
     "timeframe": "2h",
@@ -7542,6 +7414,12 @@
         "observed_close": 1798113599999,
         "change_pct": -0.36101,
         "direction_favorable": true
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1798185599999,
+        "change_pct": -1.38387,
+        "direction_favorable": true
       }
     }
   },
@@ -7908,5 +7786,57 @@
         "direction_favorable": false
       }
     }
+  },
+  {
+    "id": "BTCUSDT:2h:1798185599999:SWEEP_HIGH",
+    "symbol": "BTCUSDT",
+    "timeframe": "2h",
+    "phase": "SWEEP_HIGH",
+    "close_time": 1798185599999,
+    "reference_price": 49836.98,
+    "volume_relative": 1.2764542856205503,
+    "support": 46132.61,
+    "resistance": 49964.84,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "BTCUSDT:4h:1798185599999:SWEEP_HIGH",
+    "symbol": "BTCUSDT",
+    "timeframe": "4h",
+    "phase": "SWEEP_HIGH",
+    "close_time": 1798185599999,
+    "reference_price": 49836.98,
+    "volume_relative": 1.0477527234798794,
+    "support": 44468.0,
+    "resistance": 49964.84,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "RAYUSDT:2h:1798185599999:SWEEP_HIGH",
+    "symbol": "RAYUSDT",
+    "timeframe": "2h",
+    "phase": "SWEEP_HIGH",
+    "close_time": 1798185599999,
+    "reference_price": 1.3775,
+    "volume_relative": 3.2006918836419507,
+    "support": 1.1963,
+    "resistance": 1.3808,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "RAYUSDT:4h:1798185599999:BREAK_UP",
+    "symbol": "RAYUSDT",
+    "timeframe": "4h",
+    "phase": "BREAK_UP",
+    "close_time": 1798185599999,
+    "reference_price": 1.3775,
+    "volume_relative": 3.6145792993444674,
+    "support": 1.1772,
+    "resistance": 1.3311,
+    "hypothesis": "ALTA",
+    "audit": {}
   }
 ]
