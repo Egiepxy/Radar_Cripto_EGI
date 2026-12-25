@@ -1,37 +1,5 @@
 [
   {
-    "id": "ONDOUSDT:2h:1797508799999:SWEEP_HIGH",
-    "symbol": "ONDOUSDT",
-    "timeframe": "2h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1797508799999,
-    "reference_price": 0.2092,
-    "volume_relative": 0.4622329550709121,
-    "support": 0.1947,
-    "resistance": 0.2093,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797515999999,
-        "change_pct": -0.33461,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797523199999,
-        "change_pct": 0.95602,
-        "direction_favorable": false
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1797595199999,
-        "change_pct": -2.24665,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
     "id": "SUIUSDT:2h:1797508799999:BREAK_UP",
     "symbol": "SUIUSDT",
     "timeframe": "2h",
@@ -7798,6 +7766,12 @@
         "observed_close": 1798156799999,
         "change_pct": 1.7571,
         "direction_favorable": false
+      },
+      "24h": {
+        "status": "MEDIDO",
+        "observed_close": 1798228799999,
+        "change_pct": 2.2721,
+        "direction_favorable": false
       }
     }
   },
@@ -7916,7 +7890,20 @@
     "support": 0.7355,
     "resistance": 0.8315,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798221599999,
+        "change_pct": -0.07402,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798228799999,
+        "change_pct": 0.54281,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "AAVEUSDT:4h:1798214399999:SWEEP_HIGH",
@@ -7929,6 +7916,32 @@
     "support": 88.58,
     "resistance": 99.27,
     "hypothesis": "BAIXA",
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798221599999,
+        "change_pct": -0.23256,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798228799999,
+        "change_pct": -0.16913,
+        "direction_favorable": true
+      }
+    }
+  },
+  {
+    "id": "ONDOUSDT:2h:1798228799999:SWEEP_LOW",
+    "symbol": "ONDOUSDT",
+    "timeframe": "2h",
+    "phase": "SWEEP_LOW",
+    "close_time": 1798228799999,
+    "reference_price": 0.1573,
+    "volume_relative": 0.23559731747192508,
+    "support": 0.1567,
+    "resistance": 0.1698,
+    "hypothesis": "ALTA",
     "audit": {}
   }
 ]
