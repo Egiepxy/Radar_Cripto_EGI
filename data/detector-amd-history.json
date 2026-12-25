@@ -7894,6 +7894,19 @@
     "support": 44468.0,
     "resistance": 49907.81,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798149599999,
+        "change_pct": 0.48758,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798156799999,
+        "change_pct": 1.7571,
+        "direction_favorable": false
+      }
+    }
   }
 ]
