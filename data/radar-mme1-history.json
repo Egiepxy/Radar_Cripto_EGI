@@ -1663,27 +1663,17 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 100
+    },
+    {
+      "id": "ZECUSDT:15m:1798399799999:LONG",
+      "time": 1798399799999,
+      "symbol": "ZECUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 99
     }
   ],
   "trades": [
-    {
-      "id": "NEARUSDT:15m:1794333599999:SHORT",
-      "symbol": "NEARUSDT",
-      "tf": "15m",
-      "direction": "SHORT",
-      "signal_close": 1794333599999,
-      "entry": 3.528,
-      "stop": 3.611932142857143,
-      "r1": 3.444067857142857,
-      "r2": 3.3601357142857142,
-      "relok": 99,
-      "iqe": 99,
-      "status": "STOP",
-      "checked_to": 1794336299999,
-      "hit1r": false,
-      "result_r": -1,
-      "exit_time": 1794336299999
-    },
     {
       "id": "XAUTUSDT:15m:1794333599999:SHORT",
       "symbol": "XAUTUSDT",
@@ -5225,7 +5215,7 @@
       "relok": 100,
       "iqe": 100,
       "status": "ABERTA",
-      "checked_to": 1798382699999,
+      "checked_to": 1798399799999,
       "hit1r": true,
       "result_r": null,
       "exit_time": null
@@ -5265,6 +5255,24 @@
       "hit1r": false,
       "result_r": -1,
       "exit_time": 1798271999999
+    },
+    {
+      "id": "ZECUSDT:15m:1798399799999:LONG",
+      "symbol": "ZECUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1798399799999,
+      "entry": 825.4,
+      "stop": 819.0217857142857,
+      "r1": 831.7782142857143,
+      "r2": 838.1564285714286,
+      "relok": 99,
+      "iqe": 99,
+      "status": "ABERTA",
+      "checked_to": 1798399799999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
