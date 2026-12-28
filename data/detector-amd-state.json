@@ -1,84 +1,84 @@
 {
   "bootstrapped": true,
-  "regime": "MISTO",
+  "regime": "DEFENSIVO",
   "strength_classes": {
     "ETHUSDT": {
       "class": "NEUTRO",
-      "closed": 1798408799999
+      "closed": 1798430399999
     },
     "SOLUSDT": {
       "class": "NEUTRO",
-      "closed": 1798408799999
+      "closed": 1798430399999
     },
     "BNBUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "XRPUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "LINKUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "ADAUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "DOGEUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "AVAXUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "AAVEUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "FORTE",
+      "closed": 1798430399999
     },
     "UNIUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "FORTE",
+      "closed": 1798430399999
     },
     "ONDOUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "FORTE",
+      "closed": 1798430399999
     },
     "SUIUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "NEARUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "FORTE",
+      "closed": 1798430399999
     },
     "WLDUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "FORTE",
+      "closed": 1798430399999
     },
     "ETHFIUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "TIAUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "PEPEUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "NEUTRO",
+      "closed": 1798430399999
     },
     "FLOKIUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "FORTE",
+      "closed": 1798430399999
     },
     "RAYUSDT": {
-      "class": "SEM DADOS",
-      "closed": 1798415999999
+      "class": "FORTE",
+      "closed": 1798430399999
     }
   },
   "pending": [],
-  "last_bucket": 499560
+  "last_bucket": 499565
 }
