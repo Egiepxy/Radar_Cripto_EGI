@@ -1687,27 +1687,17 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 98
+    },
+    {
+      "id": "NVDABUSDT:15m:1798493399999:LONG",
+      "time": 1798493399999,
+      "symbol": "NVDABUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
     }
   ],
   "trades": [
-    {
-      "id": "UNIUSDT:15m:1794353399999:SHORT",
-      "symbol": "UNIUSDT",
-      "tf": "15m",
-      "direction": "SHORT",
-      "signal_close": 1794353399999,
-      "entry": 6.663,
-      "stop": 6.7812214285714285,
-      "r1": 6.544778571428572,
-      "r2": 6.426557142857144,
-      "relok": 98,
-      "iqe": 98,
-      "status": "STOP",
-      "checked_to": 1794361499999,
-      "hit1r": false,
-      "result_r": -1,
-      "exit_time": 1794361499999
-    },
     {
       "id": "SPCXBUSDT:15m:1794353399999:LONG",
       "symbol": "SPCXBUSDT",
@@ -5266,11 +5256,11 @@
       "r2": 0.7592192857142859,
       "relok": 99,
       "iqe": 99,
-      "status": "ABERTA",
-      "checked_to": 1798455599999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1798473599999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1798473599999
     },
     {
       "id": "NEARUSDT:15m:1798455599999:SHORT",
@@ -5284,8 +5274,26 @@
       "r2": 2.0317142857142847,
       "relok": 98,
       "iqe": 98,
+      "status": "STOP",
+      "checked_to": 1798457399999,
+      "hit1r": false,
+      "result_r": -1,
+      "exit_time": 1798457399999
+    },
+    {
+      "id": "NVDABUSDT:15m:1798493399999:LONG",
+      "symbol": "NVDABUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1798493399999,
+      "entry": 141.56,
+      "stop": 139.80817857142858,
+      "r1": 143.31182142857142,
+      "r2": 145.06364285714284,
+      "relok": 98,
+      "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1798455599999,
+      "checked_to": 1798493399999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
