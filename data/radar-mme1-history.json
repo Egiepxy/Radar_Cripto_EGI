@@ -1671,45 +1671,25 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 99
+    },
+    {
+      "id": "XRPUSDT:15m:1798455599999:SHORT",
+      "time": 1798455599999,
+      "symbol": "XRPUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 99
+    },
+    {
+      "id": "NEARUSDT:15m:1798455599999:SHORT",
+      "time": 1798455599999,
+      "symbol": "NEARUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
-    {
-      "id": "XAUTUSDT:15m:1794333599999:SHORT",
-      "symbol": "XAUTUSDT",
-      "tf": "15m",
-      "direction": "SHORT",
-      "signal_close": 1794333599999,
-      "entry": 4009.11,
-      "stop": 4043.7554999999998,
-      "r1": 3974.4645000000005,
-      "r2": 3939.819000000001,
-      "relok": 98,
-      "iqe": 98,
-      "status": "STOP",
-      "checked_to": 1794361499999,
-      "hit1r": false,
-      "result_r": -1,
-      "exit_time": 1794361499999
-    },
-    {
-      "id": "SUIUSDT:15m:1794333599999:SHORT",
-      "symbol": "SUIUSDT",
-      "tf": "15m",
-      "direction": "SHORT",
-      "signal_close": 1794333599999,
-      "entry": 0.8126,
-      "stop": 0.8206657142857143,
-      "r1": 0.8045342857142856,
-      "r2": 0.7964685714285713,
-      "relok": 98,
-      "iqe": 98,
-      "status": "STOP",
-      "checked_to": 1794342599999,
-      "hit1r": false,
-      "result_r": -1,
-      "exit_time": 1794342599999
-    },
     {
       "id": "UNIUSDT:15m:1794353399999:SHORT",
       "symbol": "UNIUSDT",
@@ -5214,11 +5194,11 @@
       "r2": 51122.847499999996,
       "relok": 100,
       "iqe": 100,
-      "status": "ABERTA",
-      "checked_to": 1798426799999,
+      "status": "STOP",
+      "checked_to": 1798431299999,
       "hit1r": true,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1798431299999
     },
     {
       "id": "XRPUSDT:15m:1798159499999:LONG",
@@ -5273,6 +5253,42 @@
       "hit1r": false,
       "result_r": -1,
       "exit_time": 1798403399999
+    },
+    {
+      "id": "XRPUSDT:15m:1798455599999:SHORT",
+      "symbol": "XRPUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1798455599999,
+      "entry": 0.7677,
+      "stop": 0.7719403571428571,
+      "r1": 0.763459642857143,
+      "r2": 0.7592192857142859,
+      "relok": 99,
+      "iqe": 99,
+      "status": "ABERTA",
+      "checked_to": 1798455599999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
+    },
+    {
+      "id": "NEARUSDT:15m:1798455599999:SHORT",
+      "symbol": "NEARUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1798455599999,
+      "entry": 2.094,
+      "stop": 2.1251428571428574,
+      "r1": 2.0628571428571423,
+      "r2": 2.0317142857142847,
+      "relok": 98,
+      "iqe": 98,
+      "status": "ABERTA",
+      "checked_to": 1798455599999,
+      "hit1r": false,
+      "result_r": null,
+      "exit_time": null
     }
   ]
 }
