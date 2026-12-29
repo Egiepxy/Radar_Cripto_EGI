@@ -4,81 +4,81 @@
   "strength_classes": {
     "ETHUSDT": {
       "class": "NEUTRO",
-      "closed": 1798502399999
+      "closed": 1798523999999
     },
     "SOLUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "NEUTRO",
+      "closed": 1798523999999
     },
     "BNBUSDT": {
       "class": "NEUTRO",
-      "closed": 1798502399999
+      "closed": 1798523999999
     },
     "XRPUSDT": {
       "class": "NEUTRO",
-      "closed": 1798502399999
+      "closed": 1798523999999
     },
     "LINKUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "NEUTRO",
+      "closed": 1798523999999
     },
     "ADAUSDT": {
-      "class": "NEUTRO",
-      "closed": 1798502399999
+      "class": "FRACO",
+      "closed": 1798523999999
     },
     "DOGEUSDT": {
       "class": "NEUTRO",
-      "closed": 1798502399999
+      "closed": 1798523999999
     },
     "AVAXUSDT": {
       "class": "NEUTRO",
-      "closed": 1798502399999
+      "closed": 1798523999999
     },
     "AAVEUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "FRACO",
+      "closed": 1798523999999
     },
     "UNIUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "FRACO",
+      "closed": 1798523999999
     },
     "ONDOUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "FRACO",
+      "closed": 1798523999999
     },
     "SUIUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "NEUTRO",
+      "closed": 1798523999999
     },
     "NEARUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "NEUTRO",
+      "closed": 1798523999999
     },
     "WLDUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "FRACO",
+      "closed": 1798523999999
     },
     "ETHFIUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "FRACO",
+      "closed": 1798523999999
     },
     "TIAUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "FRACO",
+      "closed": 1798523999999
     },
     "PEPEUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "NEUTRO",
+      "closed": 1798523999999
     },
     "FLOKIUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "NEUTRO",
+      "closed": 1798523999999
     },
     "RAYUSDT": {
-      "class": "FORTE",
-      "closed": 1798502399999
+      "class": "NEUTRO",
+      "closed": 1798523999999
     }
   },
   "pending": [],
-  "last_bucket": 499584
+  "last_bucket": 499591
 }
