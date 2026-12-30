@@ -5251,8 +5251,8 @@
       "relok": 99,
       "iqe": 99,
       "status": "ABERTA",
-      "checked_to": 1798648199999,
-      "hit1r": false,
+      "checked_to": 1798668899999,
+      "hit1r": true,
       "result_r": null,
       "exit_time": null
     },
@@ -5340,11 +5340,11 @@
       "r2": 150.3185714285714,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1798648199999,
-      "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "status": "2R",
+      "checked_to": 1798659899999,
+      "hit1r": true,
+      "result_r": 2,
+      "exit_time": 1798659899999
     }
   ]
 }
