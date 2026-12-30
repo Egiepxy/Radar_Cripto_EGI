@@ -1735,27 +1735,17 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 99
+    },
+    {
+      "id": "TAOUSDT:15m:1798648199999:SHORT",
+      "time": 1798648199999,
+      "symbol": "TAOUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
-    {
-      "id": "XRPUSDT:15m:1794419999999:LONG",
-      "symbol": "XRPUSDT",
-      "tf": "15m",
-      "direction": "LONG",
-      "signal_close": 1794419999999,
-      "entry": 1.0691,
-      "stop": 1.0515439285714285,
-      "r1": 1.0866560714285713,
-      "r2": 1.1042121428571428,
-      "relok": 100,
-      "iqe": 100,
-      "status": "STOP",
-      "checked_to": 1794437999999,
-      "hit1r": false,
-      "result_r": -1,
-      "exit_time": 1794437999999
-    },
     {
       "id": "HYPEUSDT:15m:1794419999999:LONG",
       "symbol": "HYPEUSDT",
@@ -5261,7 +5251,7 @@
       "relok": 99,
       "iqe": 99,
       "status": "ABERTA",
-      "checked_to": 1798619399999,
+      "checked_to": 1798648199999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
@@ -5332,8 +5322,26 @@
       "r2": 61.16657142857142,
       "relok": 99,
       "iqe": 99,
+      "status": "STOP",
+      "checked_to": 1798645499999,
+      "hit1r": true,
+      "result_r": -1,
+      "exit_time": 1798645499999
+    },
+    {
+      "id": "TAOUSDT:15m:1798648199999:SHORT",
+      "symbol": "TAOUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1798648199999,
+      "entry": 156.6,
+      "stop": 159.7407142857143,
+      "r1": 153.4592857142857,
+      "r2": 150.3185714285714,
+      "relok": 98,
+      "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1798619399999,
+      "checked_to": 1798648199999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
