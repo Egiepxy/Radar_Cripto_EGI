@@ -1807,27 +1807,17 @@
       "type": "SINAL",
       "direction": "SHORT",
       "relok": 98
+    },
+    {
+      "id": "SOXLBUSDT:15m:1798775999999:LONG",
+      "time": 1798775999999,
+      "symbol": "SOXLBUSDT",
+      "type": "SINAL",
+      "direction": "LONG",
+      "relok": 98
     }
   ],
   "trades": [
-    {
-      "id": "AVAXUSDT:15m:1794501899999:SHORT",
-      "symbol": "AVAXUSDT",
-      "tf": "15m",
-      "direction": "SHORT",
-      "signal_close": 1794501899999,
-      "entry": 8.33,
-      "stop": 8.425310714285715,
-      "r1": 8.234689285714285,
-      "r2": 8.139378571428571,
-      "relok": 98,
-      "iqe": 98,
-      "status": "2R",
-      "checked_to": 1794540599999,
-      "hit1r": true,
-      "result_r": 2,
-      "exit_time": 1794540599999
-    },
     {
       "id": "LINKUSDT:15m:1794521699999:LONG",
       "symbol": "LINKUSDT",
@@ -5404,8 +5394,26 @@
       "r2": 0.22093642857142856,
       "relok": 98,
       "iqe": 98,
+      "status": "STOP",
+      "checked_to": 1798766099999,
+      "hit1r": false,
+      "result_r": -1,
+      "exit_time": 1798766099999
+    },
+    {
+      "id": "SOXLBUSDT:15m:1798775999999:LONG",
+      "symbol": "SOXLBUSDT",
+      "tf": "15m",
+      "direction": "LONG",
+      "signal_close": 1798775999999,
+      "entry": 33.98,
+      "stop": 33.38446428571429,
+      "r1": 34.57553571428571,
+      "r2": 35.171071428571416,
+      "relok": 98,
+      "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1798760699999,
+      "checked_to": 1798775999999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
