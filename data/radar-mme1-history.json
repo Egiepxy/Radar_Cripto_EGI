@@ -1823,27 +1823,17 @@
       "type": "SINAL",
       "direction": "LONG",
       "relok": 100
+    },
+    {
+      "id": "ZECUSDT:15m:1798853399999:SHORT",
+      "time": 1798853399999,
+      "symbol": "ZECUSDT",
+      "type": "SINAL",
+      "direction": "SHORT",
+      "relok": 98
     }
   ],
   "trades": [
-    {
-      "id": "ZECUSDT:15m:1794566699999:LONG",
-      "symbol": "ZECUSDT",
-      "tf": "15m",
-      "direction": "LONG",
-      "signal_close": 1794566699999,
-      "entry": 947.19,
-      "stop": 933.1223214285714,
-      "r1": 961.2576785714288,
-      "r2": 975.3253571428575,
-      "relok": 100,
-      "iqe": 100,
-      "status": "2R",
-      "checked_to": 1794572099999,
-      "hit1r": true,
-      "result_r": 2,
-      "exit_time": 1794572099999
-    },
     {
       "id": "SUIUSDT:15m:1794566699999:LONG",
       "symbol": "SUIUSDT",
@@ -5402,11 +5392,11 @@
       "r2": 35.171071428571416,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1798835399999,
+      "status": "STOP",
+      "checked_to": 1798838099999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1798838099999
     },
     {
       "id": "ETHUSDT:15m:1798807499999:LONG",
@@ -5420,8 +5410,26 @@
       "r2": 1660.2432857142858,
       "relok": 100,
       "iqe": 100,
+      "status": "STOP",
+      "checked_to": 1798838099999,
+      "hit1r": false,
+      "result_r": -1,
+      "exit_time": 1798838099999
+    },
+    {
+      "id": "ZECUSDT:15m:1798853399999:SHORT",
+      "symbol": "ZECUSDT",
+      "tf": "15m",
+      "direction": "SHORT",
+      "signal_close": 1798853399999,
+      "entry": 986.3,
+      "stop": 1000.91,
+      "r1": 971.6899999999999,
+      "r2": 957.0799999999999,
+      "relok": 98,
+      "iqe": 98,
       "status": "ABERTA",
-      "checked_to": 1798835399999,
+      "checked_to": 1798853399999,
       "hit1r": false,
       "result_r": null,
       "exit_time": null
