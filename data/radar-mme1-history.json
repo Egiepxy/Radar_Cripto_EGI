@@ -5436,11 +5436,11 @@
       "r2": 0.5080464285714288,
       "relok": 98,
       "iqe": 98,
-      "status": "ABERTA",
-      "checked_to": 1798878599999,
+      "status": "STOP",
+      "checked_to": 1798882199999,
       "hit1r": false,
-      "result_r": null,
-      "exit_time": null
+      "result_r": -1,
+      "exit_time": 1798882199999
     }
   ]
 }
