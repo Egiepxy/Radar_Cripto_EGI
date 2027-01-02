@@ -1,485 +1,5 @@
 [
   {
-    "id": "BNBUSDT:4h:1797983999999:BREAK_UP",
-    "symbol": "BNBUSDT",
-    "timeframe": "4h",
-    "phase": "BREAK_UP",
-    "close_time": 1797983999999,
-    "reference_price": 461.2,
-    "volume_relative": 4.3968688638048485,
-    "support": 435.1,
-    "resistance": 457.6,
-    "hypothesis": "ALTA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797991199999,
-        "change_pct": -1.58283,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797998399999,
-        "change_pct": -2.732,
-        "direction_favorable": false
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798070399999,
-        "change_pct": -1.56114,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "LINKUSDT:4h:1797983999999:SWEEP_HIGH",
-    "symbol": "LINKUSDT",
-    "timeframe": "4h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1797983999999,
-    "reference_price": 7.878,
-    "volume_relative": 3.034683091581199,
-    "support": 7.479,
-    "resistance": 8.084,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797991199999,
-        "change_pct": -2.06905,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797998399999,
-        "change_pct": -2.80528,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798070399999,
-        "change_pct": -2.05636,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
-    "id": "ADAUSDT:4h:1797983999999:SWEEP_HIGH",
-    "symbol": "ADAUSDT",
-    "timeframe": "4h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1797983999999,
-    "reference_price": 0.1304,
-    "volume_relative": 5.36808851408607,
-    "support": 0.1218,
-    "resistance": 0.1356,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797991199999,
-        "change_pct": -2.76074,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797998399999,
-        "change_pct": -3.60429,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798070399999,
-        "change_pct": -2.22393,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
-    "id": "DOGEUSDT:4h:1797983999999:BREAK_UP",
-    "symbol": "DOGEUSDT",
-    "timeframe": "4h",
-    "phase": "BREAK_UP",
-    "close_time": 1797983999999,
-    "reference_price": 0.05125,
-    "volume_relative": 4.233363456156636,
-    "support": 0.04669,
-    "resistance": 0.05118,
-    "hypothesis": "ALTA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797991199999,
-        "change_pct": -2.57561,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797998399999,
-        "change_pct": -3.70732,
-        "direction_favorable": false
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798070399999,
-        "change_pct": -2.82927,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "AVAXUSDT:4h:1797983999999:SWEEP_HIGH",
-    "symbol": "AVAXUSDT",
-    "timeframe": "4h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1797983999999,
-    "reference_price": 5.82,
-    "volume_relative": 5.495422555220013,
-    "support": 5.54,
-    "resistance": 6.165,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797991199999,
-        "change_pct": -1.46048,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1797998399999,
-        "change_pct": -2.45704,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798070399999,
-        "change_pct": 0.54983,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "ETHFIUSDT:2h:1797991199999:BREAK_DOWN",
-    "symbol": "ETHFIUSDT",
-    "timeframe": "2h",
-    "phase": "BREAK_DOWN",
-    "close_time": 1797991199999,
-    "reference_price": 0.3407,
-    "volume_relative": 1.4153005249112496,
-    "support": 0.3431,
-    "resistance": 0.3746,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1797998399999,
-        "change_pct": -0.02935,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798005599999,
-        "change_pct": -2.61227,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798077599999,
-        "change_pct": 4.13854,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "PEPEUSDT:4h:1798012799999:SWEEP_LOW",
-    "symbol": "PEPEUSDT",
-    "timeframe": "4h",
-    "phase": "SWEEP_LOW",
-    "close_time": 1798012799999,
-    "reference_price": 3.88e-06,
-    "volume_relative": 0.953465381020325,
-    "support": 3.82e-06,
-    "resistance": 4.18e-06,
-    "hypothesis": "ALTA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798019999999,
-        "change_pct": -0.7732,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798027199999,
-        "change_pct": -0.25773,
-        "direction_favorable": false
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798099199999,
-        "change_pct": 0.51546,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
-    "id": "ONDOUSDT:2h:1798099199999:SWEEP_HIGH",
-    "symbol": "ONDOUSDT",
-    "timeframe": "2h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1798099199999,
-    "reference_price": 0.1662,
-    "volume_relative": 0.5646760825432068,
-    "support": 0.1463,
-    "resistance": 0.1666,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798106399999,
-        "change_pct": 0.06017,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798113599999,
-        "change_pct": -0.36101,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798185599999,
-        "change_pct": -1.38387,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
-    "id": "BTCUSDT:2h:1798127999999:SWEEP_HIGH",
-    "symbol": "BTCUSDT",
-    "timeframe": "2h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1798127999999,
-    "reference_price": 49370.35,
-    "volume_relative": 3.0929252952549553,
-    "support": 46132.61,
-    "resistance": 49588.0,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798135199999,
-        "change_pct": 0.47085,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798142399999,
-        "change_pct": -2.04009,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798214399999,
-        "change_pct": 0.18768,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "BTCUSDT:4h:1798127999999:SWEEP_HIGH",
-    "symbol": "BTCUSDT",
-    "timeframe": "4h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1798127999999,
-    "reference_price": 49370.35,
-    "volume_relative": 2.1035636275216274,
-    "support": 44468.0,
-    "resistance": 49588.0,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798135199999,
-        "change_pct": 0.47085,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798142399999,
-        "change_pct": -2.04009,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798214399999,
-        "change_pct": 0.18768,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "ETHUSDT:2h:1798127999999:SWEEP_HIGH",
-    "symbol": "ETHUSDT",
-    "timeframe": "2h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1798127999999,
-    "reference_price": 1578.29,
-    "volume_relative": 2.7789603713036617,
-    "support": 1483.44,
-    "resistance": 1584.57,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798135199999,
-        "change_pct": -0.33707,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798142399999,
-        "change_pct": -2.8062,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798214399999,
-        "change_pct": -0.24774,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
-    "id": "ETHUSDT:4h:1798127999999:SWEEP_HIGH",
-    "symbol": "ETHUSDT",
-    "timeframe": "4h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1798127999999,
-    "reference_price": 1578.29,
-    "volume_relative": 1.9781133954652161,
-    "support": 1446.31,
-    "resistance": 1584.57,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798135199999,
-        "change_pct": -0.33707,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798142399999,
-        "change_pct": -2.8062,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798214399999,
-        "change_pct": -0.24774,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
-    "id": "XRPUSDT:2h:1798127999999:BREAK_UP",
-    "symbol": "XRPUSDT",
-    "timeframe": "2h",
-    "phase": "BREAK_UP",
-    "close_time": 1798127999999,
-    "reference_price": 0.82,
-    "volume_relative": 4.767739570473101,
-    "support": 0.7535,
-    "resistance": 0.8013,
-    "hypothesis": "ALTA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798135199999,
-        "change_pct": -0.39024,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798142399999,
-        "change_pct": -2.73171,
-        "direction_favorable": false
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798214399999,
-        "change_pct": -1.14634,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "XRPUSDT:4h:1798127999999:BREAK_UP",
-    "symbol": "XRPUSDT",
-    "timeframe": "4h",
-    "phase": "BREAK_UP",
-    "close_time": 1798127999999,
-    "reference_price": 0.82,
-    "volume_relative": 3.803496863101653,
-    "support": 0.7355,
-    "resistance": 0.8013,
-    "hypothesis": "ALTA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798135199999,
-        "change_pct": -0.39024,
-        "direction_favorable": false
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798142399999,
-        "change_pct": -2.73171,
-        "direction_favorable": false
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798214399999,
-        "change_pct": -1.14634,
-        "direction_favorable": false
-      }
-    }
-  },
-  {
-    "id": "ADAUSDT:2h:1798127999999:SWEEP_HIGH",
-    "symbol": "ADAUSDT",
-    "timeframe": "2h",
-    "phase": "SWEEP_HIGH",
-    "close_time": 1798127999999,
-    "reference_price": 0.1328,
-    "volume_relative": 2.7081269171446447,
-    "support": 0.1238,
-    "resistance": 0.134,
-    "hypothesis": "BAIXA",
-    "audit": {
-      "2h": {
-        "status": "MEDIDO",
-        "observed_close": 1798135199999,
-        "change_pct": -0.67771,
-        "direction_favorable": true
-      },
-      "4h": {
-        "status": "MEDIDO",
-        "observed_close": 1798142399999,
-        "change_pct": -3.31325,
-        "direction_favorable": true
-      },
-      "24h": {
-        "status": "MEDIDO",
-        "observed_close": 1798214399999,
-        "change_pct": -2.25904,
-        "direction_favorable": true
-      }
-    }
-  },
-  {
     "id": "AAVEUSDT:2h:1798127999999:SWEEP_HIGH",
     "symbol": "AAVEUSDT",
     "timeframe": "2h",
@@ -6974,7 +6494,20 @@
     "support": 47021.51,
     "resistance": 51305.24,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": 0.20231,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -0.68932,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "BTCUSDT:4h:1798847999999:BREAK_DOWN",
@@ -6987,7 +6520,20 @@
     "support": 47703.3,
     "resistance": 51691.63,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -0.39062,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.18911,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "ETHUSDT:2h:1798855199999:SWEEP_LOW",
@@ -7000,7 +6546,20 @@
     "support": 1542.74,
     "resistance": 1652.16,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.27699,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.425,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "SOLUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7013,7 +6572,20 @@
     "support": 58.35,
     "resistance": 63.07,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.22341,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.30607,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "SOLUSDT:4h:1798847999999:SWEEP_LOW",
@@ -7026,7 +6598,20 @@
     "support": 58.47,
     "resistance": 63.07,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -0.75047,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.9722,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "BNBUSDT:2h:1798855199999:SWEEP_LOW",
@@ -7039,7 +6624,20 @@
     "support": 447.4,
     "resistance": 476.5,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": 0.15615,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -0.51305,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "BNBUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7052,7 +6650,20 @@
     "support": 453.3,
     "resistance": 478.8,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -0.31132,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.15566,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "XRPUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7065,7 +6676,20 @@
     "support": 0.7233,
     "resistance": 0.7676,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": 0.23549,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -0.41557,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "XRPUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7078,7 +6702,20 @@
     "support": 0.7323,
     "resistance": 0.7775,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -1.08249,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.84955,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "LINKUSDT:2h:1798855199999:SWEEP_LOW",
@@ -7091,7 +6728,20 @@
     "support": 7.156,
     "resistance": 7.811,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.20891,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.14206,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "LINKUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7104,7 +6754,20 @@
     "support": 7.3,
     "resistance": 7.946,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -0.4851,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.693,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "ADAUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7117,7 +6780,20 @@
     "support": 0.1217,
     "resistance": 0.1312,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": 0.08258,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.7341,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "DOGEUSDT:2h:1798855199999:SWEEP_LOW",
@@ -7130,7 +6806,20 @@
     "support": 0.04343,
     "resistance": 0.04823,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": 0.11418,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -0.09135,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "DOGEUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7143,7 +6832,20 @@
     "support": 0.04538,
     "resistance": 0.04839,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -0.49989,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.38628,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "AVAXUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7156,7 +6858,20 @@
     "support": 5.351,
     "resistance": 5.749,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.16826,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -0.52346,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "AVAXUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7169,7 +6884,20 @@
     "support": 5.453,
     "resistance": 5.846,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -1.21884,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -1.38504,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "AAVEUSDT:2h:1798855199999:SWEEP_LOW",
@@ -7182,7 +6910,20 @@
     "support": 91.5,
     "resistance": 98.87,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.47988,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -0.82888,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "UNIUSDT:2h:1798855199999:SWEEP_LOW",
@@ -7195,7 +6936,20 @@
     "support": 4.611,
     "resistance": 5.032,
     "hypothesis": "ALTA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -1.21422,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -2.18994,
+        "direction_favorable": false
+      }
+    }
   },
   {
     "id": "SUIUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7208,7 +6962,20 @@
     "support": 0.5332,
     "resistance": 0.5761,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.52731,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.67608,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "WLDUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7221,7 +6988,20 @@
     "support": 0.2213,
     "resistance": 0.2657,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -0.46211,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.36969,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "ETHFIUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7234,7 +7014,20 @@
     "support": 0.3029,
     "resistance": 0.3401,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -1.12844,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.52672,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "ETHFIUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7247,7 +7040,20 @@
     "support": 0.314,
     "resistance": 0.3497,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -1.43932,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -2.55152,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "TIAUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7260,7 +7066,20 @@
     "support": 0.2388,
     "resistance": 0.2693,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.04232,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.1003,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "PEPEUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7273,7 +7092,20 @@
     "support": 3.46e-06,
     "resistance": 3.95e-06,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": 0.87209,
+        "direction_favorable": false
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -0.2907,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "PEPEUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7286,7 +7118,20 @@
     "support": 3.61e-06,
     "resistance": 4.1e-06,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -1.71429,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.85714,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "FLOKIUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7299,7 +7144,20 @@
     "support": 1.386e-05,
     "resistance": 1.522e-05,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.2185,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.01966,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "FLOKIUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7312,7 +7170,20 @@
     "support": 1.43e-05,
     "resistance": 1.531e-05,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -1.50646,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -1.72166,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "RAYUSDT:2h:1798855199999:BREAK_DOWN",
@@ -7325,7 +7196,20 @@
     "support": 1.2071,
     "resistance": 1.3497,
     "hypothesis": "BAIXA",
-    "audit": {}
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -0.41052,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798869599999,
+        "change_pct": -1.55831,
+        "direction_favorable": true
+      }
+    }
   },
   {
     "id": "RAYUSDT:4h:1798847999999:BREAK_DOWN",
@@ -7337,6 +7221,214 @@
     "volume_relative": 1.434450151115862,
     "support": 1.2348,
     "resistance": 1.3798,
+    "hypothesis": "BAIXA",
+    "audit": {
+      "2h": {
+        "status": "MEDIDO",
+        "observed_close": 1798855199999,
+        "change_pct": -1.74514,
+        "direction_favorable": true
+      },
+      "4h": {
+        "status": "MEDIDO",
+        "observed_close": 1798862399999,
+        "change_pct": -2.1485,
+        "direction_favorable": true
+      }
+    }
+  },
+  {
+    "id": "SOLUSDT:4h:1798876799999:SWEEP_LOW",
+    "symbol": "SOLUSDT",
+    "timeframe": "4h",
+    "phase": "SWEEP_LOW",
+    "close_time": 1798876799999,
+    "reference_price": 57.27,
+    "volume_relative": 0.9639456915919115,
+    "support": 57.21,
+    "resistance": 63.07,
+    "hypothesis": "ALTA",
+    "audit": {}
+  },
+  {
+    "id": "XRPUSDT:2h:1798876799999:SWEEP_LOW",
+    "symbol": "XRPUSDT",
+    "timeframe": "2h",
+    "phase": "SWEEP_LOW",
+    "close_time": 1798876799999,
+    "reference_price": 0.7157,
+    "volume_relative": 0.5462718527149114,
+    "support": 0.7156,
+    "resistance": 0.7616,
+    "hypothesis": "ALTA",
+    "audit": {}
+  },
+  {
+    "id": "LINKUSDT:4h:1798876799999:BREAK_DOWN",
+    "symbol": "LINKUSDT",
+    "timeframe": "4h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 7.048,
+    "volume_relative": 1.3563920051311973,
+    "support": 7.065,
+    "resistance": 7.946,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "ADAUSDT:2h:1798876799999:SWEEP_LOW",
+    "symbol": "ADAUSDT",
+    "timeframe": "2h",
+    "phase": "SWEEP_LOW",
+    "close_time": 1798876799999,
+    "reference_price": 0.1184,
+    "volume_relative": 0.9321820585427709,
+    "support": 0.1183,
+    "resistance": 0.1312,
+    "hypothesis": "ALTA",
+    "audit": {}
+  },
+  {
+    "id": "AVAXUSDT:4h:1798876799999:SWEEP_LOW",
+    "symbol": "AVAXUSDT",
+    "timeframe": "4h",
+    "phase": "SWEEP_LOW",
+    "close_time": 1798876799999,
+    "reference_price": 5.321,
+    "volume_relative": 2.016342197329003,
+    "support": 5.287,
+    "resistance": 5.846,
+    "hypothesis": "ALTA",
+    "audit": {}
+  },
+  {
+    "id": "UNIUSDT:2h:1798876799999:BREAK_DOWN",
+    "symbol": "UNIUSDT",
+    "timeframe": "2h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 4.455,
+    "volume_relative": 1.9936261471989338,
+    "support": 4.487,
+    "resistance": 5.0,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "UNIUSDT:4h:1798876799999:BREAK_DOWN",
+    "symbol": "UNIUSDT",
+    "timeframe": "4h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 4.455,
+    "volume_relative": 1.3162632585842367,
+    "support": 4.487,
+    "resistance": 5.059,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "ONDOUSDT:4h:1798876799999:BREAK_DOWN",
+    "symbol": "ONDOUSDT",
+    "timeframe": "4h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 0.1283,
+    "volume_relative": 1.5587309670069405,
+    "support": 0.1305,
+    "resistance": 0.1522,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "SUIUSDT:2h:1798876799999:BREAK_DOWN",
+    "symbol": "SUIUSDT",
+    "timeframe": "2h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 0.5171,
+    "volume_relative": 2.01895290995584,
+    "support": 0.5182,
+    "resistance": 0.574,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "SUIUSDT:4h:1798876799999:BREAK_DOWN",
+    "symbol": "SUIUSDT",
+    "timeframe": "4h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 0.5171,
+    "volume_relative": 1.7571212590640186,
+    "support": 0.5237,
+    "resistance": 0.5778,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "TIAUSDT:2h:1798876799999:SWEEP_LOW",
+    "symbol": "TIAUSDT",
+    "timeframe": "2h",
+    "phase": "SWEEP_LOW",
+    "close_time": 1798876799999,
+    "reference_price": 0.2318,
+    "volume_relative": 0.7403773261306891,
+    "support": 0.2313,
+    "resistance": 0.2693,
+    "hypothesis": "ALTA",
+    "audit": {}
+  },
+  {
+    "id": "TIAUSDT:4h:1798876799999:SWEEP_LOW",
+    "symbol": "TIAUSDT",
+    "timeframe": "4h",
+    "phase": "SWEEP_LOW",
+    "close_time": 1798876799999,
+    "reference_price": 0.2318,
+    "volume_relative": 0.9341314274904987,
+    "support": 0.2313,
+    "resistance": 0.2693,
+    "hypothesis": "ALTA",
+    "audit": {}
+  },
+  {
+    "id": "PEPEUSDT:2h:1798876799999:BREAK_DOWN",
+    "symbol": "PEPEUSDT",
+    "timeframe": "2h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 3.38e-06,
+    "volume_relative": 1.3516620334995864,
+    "support": 3.41e-06,
+    "resistance": 3.92e-06,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "FLOKIUSDT:2h:1798876799999:BREAK_DOWN",
+    "symbol": "FLOKIUSDT",
+    "timeframe": "2h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 1.351e-05,
+    "volume_relative": 1.7740904922794478,
+    "support": 1.354e-05,
+    "resistance": 1.502e-05,
+    "hypothesis": "BAIXA",
+    "audit": {}
+  },
+  {
+    "id": "FLOKIUSDT:4h:1798876799999:BREAK_DOWN",
+    "symbol": "FLOKIUSDT",
+    "timeframe": "4h",
+    "phase": "BREAK_DOWN",
+    "close_time": 1798876799999,
+    "reference_price": 1.351e-05,
+    "volume_relative": 1.4220599761150698,
+    "support": 1.359e-05,
+    "resistance": 1.531e-05,
     "hypothesis": "BAIXA",
     "audit": {}
   }
